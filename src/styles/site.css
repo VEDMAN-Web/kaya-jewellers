@@ -18,3 +18,14 @@ html{-webkit-text-size-adjust:100%}body{margin:0;background:#3E0714}.K{overflow:
 .K .form .btn[type="submit"]{width:100%}.K .it .er{font-size:14.5px}.tabs a,.tabs button{-webkit-tap-highlight-color:transparent}
 @media (max-width:920px){.side:not(.open) .fold{visibility:hidden!important}.rvl{grid-template-columns:minmax(0,1fr)}.K .an2>a{flex:none;white-space:nowrap;border:0;border-left:1px solid #F0DFBA}.pcl{max-width:100%}.co .pc2,.acm .pc2{grid-template-columns:1fr 1fr!important}}
 @media (prefers-reduced-motion:reduce){.K *,.K *::before,.K *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js .rv,.js .wds .wd>span{opacity:1!important;transform:none!important}}
+/* The first screen on a computer: as tall as the window allows, with the photos growing along. The round photos below still show. */
+@media (min-width:921px){.hero{--hh:clamp(470px,calc(100svh - 104px),600px);--aw:min(250px,calc((var(--hh) - 196px)*.68));--ah:calc(var(--aw)*1.47);height:var(--hh)}
+.hero .hg{top:72px;bottom:26px;grid-template-columns:440px calc(var(--aw)*2.48);align-content:center}.hero .ht{gap:18px}.hero .ht h1{font-size:34px;line-height:44px}.hero .ht .j{font-size:16px;line-height:26px;max-width:404px}
+.hero .arcs{height:calc(var(--ah) + 4px)}.K .hero .arc{width:var(--aw);height:var(--ah);margin-left:calc(var(--aw)/-2);border-radius:calc(var(--aw)/2) calc(var(--aw)/2) 0 0}.hero .arc>span{border-radius:calc(var(--aw)/2 - 5px) calc(var(--aw)/2 - 5px) 0 0}
+.hero .arc.p1{transform:translateX(calc(var(--aw)*.89)) scale(.7)}.hero .arc.p3{transform:translateX(calc(var(--aw)*-.89)) scale(.7)}.hero .capt{margin-top:12px}}
+@media (min-width:921px) and (max-width:1180px){.hero{--aw:min(196px,calc((var(--hh) - 196px)*.68))}.hero .hg{grid-template-columns:minmax(0,1fr) 486px}.hero .ht h1{font-size:32px;line-height:41px}}
+@media (min-width:921px) and (max-width:1180px){.hero .bar,.hero .hg{padding-inline:52px}}
+/* gold has its own light: black shading would turn it olive */
+.hero>.bg.v5{background-color:#6B3F09;background-image:radial-gradient(54% 96% at 65% 40%,#DBA53F 0,#C48A2A 30%,#96601A 62%,rgba(107,63,9,0) 100%)}
+.v5 .hero .capt h2{color:#FFF6DF}.v5 .hero .capt p{color:#FFF1D0}
+.hero .bar img[src*="logo"]{transition:filter var(--t)}.v5 .hero .bar img[src*="logo"]{filter:brightness(0) invert(1) sepia(.28) saturate(1.3)}.v5 .hero .acts .lk{color:#FFF6DF}

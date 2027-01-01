@@ -3,8 +3,8 @@ import { useRef, useState } from 'react'
 import { addPhotos } from '@/app/admin/actions'
 import { I, say } from './kit'
 
-/** The five velvet colours, in the same order as on the website. */
-export const VEL: [string, string][] = [['Emerald', 'e'], ['Wine', 'w'], ['Navy', 'n'], ['Coffee', 'c'], ['Ruby', 'r']]
+/** The six velvet colours, in the same order as on the website. */
+export const VEL: [string, string][] = [['Emerald', 'e'], ['Wine', 'w'], ['Navy', 'n'], ['Coffee', 'c'], ['Ruby', 'r'], ['Gold', 'g']]
 export const Velvets = ({ at, set }: { at: number; set: (i: number) => void }) => <div className="f"><span>Velvet colour</span><div className="vlv">{VEL.map(([t, c], i) => <button key={t} type="button" className={'vb ' + c} aria-pressed={at === i} aria-label={t} title={t} onClick={() => set(i)} />)}</div></div>
 /** A button that takes photos from the phone or computer, by tap or by drop. */
 export function Drop({ done, wide, alt = '' }: { done: (refs: string[]) => void; wide?: boolean; alt?: string }) {

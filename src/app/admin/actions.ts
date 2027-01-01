@@ -100,7 +100,7 @@ export async function saveDesign(d: Draft): Promise<Res & { code?: string }> {
   if (mrp && mrp < price) return { error: 'The old price must be higher than the price.' }
   const [same] = await sql`select code from products where code = ${code}`
   if (same && code !== d.from) return { error: `The code ${code} is already used by another design.` }
-  const row = { code, name, slug: slugOf(name + ' ' + code), cat: str(d.cat, 60), typ: str(d.typ, 60), occ: str(d.occ, 60), tone: list(d.tone), stone: list(d.stone), box: list(d.box), set_text: str(d.set_text, 160), look: str(d.look, 160), d: str(d.d, 2000), wear: str(d.wear, 1000), price, mrp: mrp || null, stock: int(d.stock, 0, 1e5), photos: list(d.photos), velvet: int(d.velvet, 0, 4), rank: int(d.rank, 0, 1e5), live: !!d.live, seo_title: str(d.seo_title, 120), seo_desc: str(d.seo_desc, 260), edited: new Date() }
+  const row = { code, name, slug: slugOf(name + ' ' + code), cat: str(d.cat, 60), typ: str(d.typ, 60), occ: str(d.occ, 60), tone: list(d.tone), stone: list(d.stone), box: list(d.box), set_text: str(d.set_text, 160), look: str(d.look, 160), d: str(d.d, 2000), wear: str(d.wear, 1000), price, mrp: mrp || null, stock: int(d.stock, 0, 1e5), photos: list(d.photos), velvet: int(d.velvet, 0, 5), rank: int(d.rank, 0, 1e5), live: !!d.live, seo_title: str(d.seo_title, 120), seo_desc: str(d.seo_desc, 260), edited: new Date() }
   if (d.from) await sql`update products set ${sql(row)} where code = ${d.from}`
   else await sql`insert into products ${sql(row)}`
   await note(me, `${d.from ? 'changed' : 'added'} the design ${name}`)

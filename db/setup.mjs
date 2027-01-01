@@ -23,6 +23,15 @@ if (!n) {
 }
 for (const [key, value] of Object.entries(seed.settings)) await sql`insert into settings (key, value) values (${key}, ${sql.json(value)}) on conflict do nothing`
 
+// Changes to data that is already saved. Each one runs a single time.
+const [{ value: done }] = await sql`insert into settings (key, value) values ('changes', '{}') on conflict (key) do update set key = excluded.key returning value`
+if (!done.gold) {
+  const [{ value: home }] = await sql`select value from settings where key = 'home'`
+  if (!home.slides.some((x) => x.velvet === 5)) home.slides.splice(2, 0, { code: 'KJ-E01', photo: 'arch22', velvet: 5 })
+  await sql`update settings set value = ${sql.json(home)} where key = 'home'`
+  await sql`update settings set value = value || '{"gold": true}' where key = 'changes'`
+}
+
 const [{ s }] = await sql`select count(*)::int s from staff`
 if (!s && process.env.OWNER_LOGIN) {
   const pass = process.env.OWNER_PASS || randomBytes(9).toString('base64url')

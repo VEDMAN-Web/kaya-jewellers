@@ -13,7 +13,7 @@ body{margin:0;background:#FBF3E2}
 .A .stp .five{grid-template-columns:repeat(5,minmax(0,1fr));min-width:470px}.A .b5{grid-template-columns:repeat(5,minmax(0,1fr))}.bn0{padding:10px 4px;color:#9A7767}.of small.dn{color:#A1183B;font-weight:600}
 .A .oc a.on{display:block;min-width:0}.A .oc .on small{display:block;font-size:13.5px;color:var(--mut)}
 .A input.stq{width:66px;height:32px;padding:2px 8px 0;text-align:right;border-color:#E3C588;font-weight:600}.A input.stq.low{color:#A1183B;border-color:#D98BA0;background:#FFF6F5}.mrp{display:block;font-size:13px;color:var(--mut);text-decoration:line-through}
-.A .sc p s{color:var(--mut)}.A .vb.r,.A .hero.r{background:#810F2A}
+.A .sc p s{color:var(--mut)}.A .vb.r,.A .hero.r{background:#810F2A}.A .vb.g{background:#B07F22}.A .hero.g{background:#8A6015}
 .A .dg li>a{display:block;color:inherit}.A .dg .noi{display:block;width:100%;height:auto;aspect-ratio:1}
 .A label.upl{position:relative;cursor:pointer;padding:10px}.A .upl.over{background:#FFE3A8;border-color:var(--ru)}.A .upl b{display:block}.A .upl:focus-within{outline:2px solid #A9761D;outline-offset:2px}
 .fl .ib{margin-left:-4px}.one1{max-width:760px}
@@ -38,3 +38,4 @@ body{margin:0;background:#FBF3E2}
 @media (max-width:760px){.A .seg a,.A .seg button{flex:1;justify-content:center;padding-inline:8px}.ro .tabs{flex:1 1 auto}.ro .tabs+.hpw{order:0}.rs1 b{flex-basis:100%;margin:0}.pb.ro code{flex-basis:100%}.A .b5{grid-template-columns:repeat(5,82vw);scroll-snap-type:x mandatory;margin-inline:-14px;padding-inline:14px;scroll-padding-left:14px}.b5 .bc{scroll-snap-align:start}.rvw li{grid-template-columns:46px minmax(0,1fr)}.rvw img{width:46px;height:46px}.rvb{grid-column:1/-1;flex-wrap:wrap;margin-top:6px}.itm{grid-template-columns:56px minmax(0,1fr)}.itm>img{width:56px;height:70px}.A .tb .gold span{display:none}.A .tb .gold{padding:0 10px}.A .ph .b.sm{padding-inline:10px}.one1{max-width:none}}
 @media (prefers-reduced-motion:reduce){.A *,.A *::before,.A *::after{animation:none!important;transition-duration:.01ms!important}}
 .sk img{flex:none}.A .stp button{z-index:1}.kv dt{flex:none}
+.A .vlv{gap:8px}.A .vb{width:28px;height:28px}

@@ -5,7 +5,7 @@
 .K button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:left}.K em,.K i{font-style:normal}
 .K :focus-visible{outline:2px solid #A9761D;outline-offset:3px}
 .K h1,.K h2{font-family:"Rozha One","Bodoni MT Black",Georgia,serif;font-weight:400;text-wrap:balance}.K h1{font-size:36px;line-height:43px;color:#FFF3D6}.K h2{font-size:29px;line-height:36px;color:var(--ru)}.K h3{font:600 15.5px/20px Hind,sans-serif}
-.v0{--v:#042416;--h:#084B2E}.v1{--v:#280D13;--h:#531B28}.v2{--v:#182139;--h:#324577}.v3{--v:#180C08;--h:#321911}.v4{--v:#3E0714;--h:#810F2A}
+.v0{--v:#042416;--h:#084B2E}.v1{--v:#280D13;--h:#531B28}.v2{--v:#182139;--h:#324577}.v3{--v:#180C08;--h:#321911}.v4{--v:#3E0714;--h:#810F2A}.v5{--v:#5E3506;--h:#B97F22}
 .w{width:100%;max-width:1128px;margin-inline:auto;padding-inline:24px;position:relative}
 .j{text-align:justify;hyphens:auto;hyphenate-limit-chars:7 3 4;text-wrap:pretty}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .swipe,.swipe2{touch-action:pan-y;user-select:none;-webkit-user-select:none}
