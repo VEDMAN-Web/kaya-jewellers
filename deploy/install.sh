@@ -27,6 +27,7 @@ WorkingDirectory=$B/live
 EnvironmentFile=$B/env
 Environment=NODE_ENV=production
 ExecStart=$NODE/node node_modules/next/dist/bin/next start -H 127.0.0.1 -p $PORT
+SuccessExitStatus=143
 Restart=always
 RestartSec=3
 MemoryMax=900M

@@ -36,3 +36,9 @@ Online shop and admin panel for Kaya Jewellery, Rajkot. The approved design is t
 ## Not in this build
 
 Courier booking, SMS login, a mobile app, other languages. Each can be added later without changing what is here.
+
+## State on 1 January 2027
+
+Steps 1 to 9 are done. Shopping journey 99 checks, admin panel 193 checks, safety and last-piece race 29 checks, all passed on computer and phone size. Scrolling stays at 60 frames a second on every page, also on a processor four times slower. Live at https://kaya.143-244-141-17.sslip.io.
+
+Still needed from the client: real prices and stock, Razorpay keys, mailbox app password, GST number, and a last look at the names and policy words.
