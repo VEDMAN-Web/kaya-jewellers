@@ -48,4 +48,4 @@ The client liked a dark, quiet, photo-led look more than the first bridal one. O
 - `src/styles/night.css` and `type.css` hold the whole look. Fonts: Italiana for headings, Albert Sans for the rest.
 - First screen: folds of velvet (`Hero` in `bits.tsx`). One photo is open, three wait beside it. Square photos work best.
 - The cloth colour chosen in admin sets the glow behind a slide, a page top or a product.
-- The first look is kept in git under the tag `first-look`.
+- The first look is the version at commit `95bf3e5`.
