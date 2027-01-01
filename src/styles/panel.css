@@ -7,6 +7,7 @@ body{margin:0;background:#FBF3E2}
 .hd1{display:inline-flex;align-items:center;gap:10px}.fx0{flex:none!important}
 .A .ts.bad{background:#7A1230}.A .ts span{max-width:min(560px,76vw)}
 .A .cby{font-size:12.5px;color:var(--mut);margin-top:auto}.pn3>.p{display:flex;flex-direction:column}
+.A input.vh{width:1px;height:1px;padding:0;border:0}
 .bad{color:#9B1030;font-weight:500}.A p.pb{padding-top:0}.cnl{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px}
 .ask2{display:inline-flex;gap:8px;animation:in .25s var(--ez) backwards}.askb{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;margin-top:12px;padding-top:12px;border-top:1px solid #F0E2C4}
 .A .stp .five{grid-template-columns:repeat(5,minmax(0,1fr));min-width:470px}.A .b5{grid-template-columns:repeat(5,minmax(0,1fr))}.bn0{padding:10px 4px;color:#9A7767}.of small.dn{color:#A1183B;font-weight:600}
