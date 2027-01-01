@@ -8,7 +8,7 @@ import { Faq, Seen } from '@/components/shop/bits'
 import { Ask, Care, Invite, Page, q, Top, wa } from '@/components/shop/frame'
 import { mini, products, settings } from '@/lib/data'
 import { sql } from '@/lib/db'
-import { day, inr, photo, word } from '@/lib/words'
+import { day, inr, photo, word, seoOf } from '@/lib/words'
 import { Buy } from './buy'
 
 export const generateStaticParams = async () => []
@@ -17,7 +17,7 @@ type P = { params: Promise<{ slug: string }> }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { p } = await load((await params).slug)
   if (!p) return {}
-  const t = p.seo_title || `${p.name}, ${inr(p.price)} | Kaya Jewellery`, d = p.seo_desc || `Buy ${p.name} online: ${p.set_text.toLowerCase()}. ${p.look}. Made in Rajkot, cash on delivery available.`.slice(0, 160)
+  const { t, d } = seoOf(p)
   return { title: t, description: d, alternates: { canonical: '/design/' + p.slug }, openGraph: { title: t, description: d, images: [photo(p.photos[0], 960)] } }
 }
 const ICON: [RegExp, string][] = [[/watch/i, 'watch'], [/earring|stud|jhumka|hoop/i, 'ear'], [/tikka/i, 'tikka'], [/ring/i, 'ring'], [/kada|bangle/i, 'kada'], [/bracelet/i, 'brace'], [/long|mala|mangalsutra|pendant|chain/i, 'long'], [/./, 'neck']]

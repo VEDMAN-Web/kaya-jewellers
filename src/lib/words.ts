@@ -48,3 +48,10 @@ export function photoSet(ref: string) {
   const [ow] = size(ref)
   return [320, 640, 960].filter((w) => w === 320 || (w === 640 && ow > 320) || (w === 960 && ow > 640)).map((w) => photo(ref, w) + ' ' + Math.min(w, ow) + 'w').join(', ')
 }
+
+/** What Google shows for a design when nobody typed their own words. */
+export function seoOf(p: { name: string; price: number; set_text: string; look: string; seo_title: string; seo_desc: string }) {
+  const long = `${p.name}, ${inr(p.price)} | Kaya Jewellery`, d = [`Buy ${p.name} online${p.set_text ? ': ' + p.set_text.toLowerCase() : ''}.`, p.look && p.look + '.', 'Made in Rajkot, cash on delivery available.'].filter(Boolean)
+  while (d.join(' ').length > 160 && d.length > 2) d.splice(1, 1)
+  return { t: p.seo_title || (long.length > 60 ? `${p.name} | Kaya Jewellery` : long), d: p.seo_desc || d.join(' ') }
+}

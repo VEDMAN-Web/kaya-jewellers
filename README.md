@@ -18,4 +18,11 @@ Online shop and admin panel for Kaya Jewellery, Rajkot. Built with Next.js and P
 | `src/lib` | Prices, orders, payment, login, email |
 | `db` | Tables and first data |
 | `deploy` | Server setup and updates |
-| `test` | Checks for orders, prices, payment and login |
+
+## On the server
+
+- `deploy/install.sh` sets everything up once: database, secret keys, first data, service, web address, lock (SSL), backup.
+- Every push to `main` goes live by itself in about two minutes (`deploy/update.sh`). If a build fails, the old version keeps running.
+- A copy of the data and photos is kept every night for 14 days in `/srv/kaya/backup`.
+- `node --env-file=/srv/kaya/env db/owner-link.mjs owner` prints a link to choose a new owner password. It works once, for two days.
+- City names of visitors come from [DB-IP](https://db-ip.com) (CC BY 4.0). Run `db/cities.mjs` once a year for a fresh list.

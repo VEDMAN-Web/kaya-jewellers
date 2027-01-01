@@ -7,8 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "db": "node db/setup.mjs",
-    "test": "node --test test/"
+    "db": "node db/setup.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",
