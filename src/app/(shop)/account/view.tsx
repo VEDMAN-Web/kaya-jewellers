@@ -1,0 +1,29 @@
+'use client'
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
+import { useEffect, useState } from 'react'
+import { None, Pic } from '@/components/ui'
+import { Cards } from '@/components/shop/card'
+import { AddressFields, Field, tel, useForm } from '@/components/shop/form'
+import { shop } from '@/components/shop/store'
+import { chip, stageName, when } from '@/components/shop/track'
+import { changePass, dropAddress, mainAddress, saveAddress, saveMe, signOut } from '@/app/actions'
+import { cityOf, day, full, inr, need, stateOf } from '@/lib/words'
+import type { Address, Mini, Order } from '@/lib/types'
+
+const BLANK = { name: '', phone: '', pin: '', house: '', area: '', city: '', state: '' }
+export function Account({ me, orders, addrs }: { me: { name: string; email: string; phone: string }; orders: Order[]; addrs: Address[] }) {
+  const [at, setAt] = useState(0), saved = shop.use((s) => s.saved), [favs, setFavs] = useState<Mini[]>([]), key = saved.join(), go = useRouter(), [adding, setAdding] = useState(false), [note, setNote] = useState('')
+  const a = useForm(BLANK, (k, v) => (k === 'pin' && /^\d{6}$/.test(v) ? { city: cityOf(v), state: stateOf(v) } : {})), d = useForm(me), p = useForm({ p1: '', p2: '' })
+  useEffect(() => { if (at === 2 && key) fetch('/api/search?codes=' + key).then((r) => r.json()).then((r) => setFavs(r.list)).catch(() => {}) }, [at, key])
+  const tabs: [string, number | string][] = [['Orders', orders.length], ['Addresses', addrs.length], ['Saved designs', saved.length], ['My details', '']]
+  const add = async () => { if (a.wrong(need(a.v, Object.keys(BLANK)))) return; const r = await saveAddress(a.v); if (a.wrong(r.bad)) return; if (r.error) return setNote(r.error); setAdding(false); a.reset(BLANK); go.refresh() }
+  const details = async (e: React.FormEvent) => { e.preventDefault(); setNote(''); if (d.wrong(need(d.v, ['name', 'phone']))) return; const r = await saveMe(d.v); if (!d.wrong(r.bad)) { setNote(r.error || 'Saved'); go.refresh() } }
+  const pass = async (e: React.FormEvent) => { e.preventDefault(); setNote(''); const r = await changePass(p.v); if (!p.wrong(r.bad)) { setNote(r.error || 'Password changed'); if (r.ok) p.reset({ p1: '', p2: '' }) } }
+  return <main><section className="sec ivory first tight"><div className="w acw"><nav className="an2" aria-label="My account"><div className="anh"><i>{me.name.split(/\s+/).map((x) => x[0]).slice(0, 2).join('').toUpperCase()}</i><div><b>{me.name}</b><span>{me.email}</span></div></div>{tabs.map(([t, n], i) => <button key={t} type="button" aria-current={at === i ? 'page' : undefined} onClick={() => { setAt(i); setNote('') }}>{t}<em>{n}</em></button>)}<button type="button" onClick={async () => { await signOut(); location.assign('/') }}>Sign out</button></nav>
+    <div className="acm">{at === 0 && <><h1>Orders</h1>{!orders.length && <None h="No orders yet" p="When you order something, you can follow it from here."><Link className="btn wine" href="/collection"><span>Shop all designs</span></Link></None>}<div className="ols">{orders.map((o) => <article className="oc" key={o.no}><div className="och"><div><b>{o.no}</b><span>{day(o.at, true)}</span></div><em className={chip(o)}>{stageName(o)}</em></div><div className="ocb"><div className="oth">{o.items.slice(0, 3).map((i) => <span className="ph" key={i.code}><Pic n={i.photo} alt={i.name} sizes="54px" /></span>)}</div><div className="oct"><b>{o.items[0]?.name}{o.items.length > 1 ? ` and ${o.items.length - 1} more` : ''}</b><span>{when(o)}</span></div><strong>{inr(o.total)}</strong><Link className="btn line dk" href={'/order/' + o.no}><span>View order</span></Link></div></article>)}</div></>}
+      {at === 1 && <><div className="ach"><h1>Addresses</h1>{!adding && <button className="btn line dk" type="button" onClick={() => setAdding(true)}><span>Add address</span></button>}</div>{adding && <div className="cp"><div className="cph"><h2>New address</h2></div><div className="cpb"><AddressFields f={a} /><div className="acts"><button className="btn wine" type="button" onClick={add}><span>Save address</span></button><button className="lk dk" type="button" onClick={() => setAdding(false)}>Cancel</button></div></div></div>}{!addrs.length && !adding && <None h="No address saved yet" p="Save one and checkout takes a few seconds." />}<div className="ads">{addrs.map((x) => <div className="ad" key={x.id}><b>{x.name}{x.main && <u>Default</u>}</b><p>{full(x)}</p><p>+91 {x.phone}</p><div>{!x.main && <button className="lk dk" type="button" onClick={async () => { await mainAddress(x.id); go.refresh() }}>Make default</button>}<button className="lk dk" type="button" onClick={async () => { await dropAddress(x.id); go.refresh() }}>Remove</button></div></div>)}</div></>}
+      {at === 2 && <><h1>Saved designs</h1>{!saved.length && <None h="No saved designs yet" p="Tap the heart on any design to keep it here for later." />}<Cards list={favs.filter((x) => saved.includes(x.code))} cls="g3" /></>}
+      {at === 3 && <><h1>My details</h1><form className="cp" onSubmit={details} noValidate><div className="cpb"><Field f={d} k="name" l="Full name" autoComplete="name" /><div className="fr2"><Field f={d} k="email" l="Email" readOnly /><Field f={d} k="phone" l="Mobile number" {...tel} /></div><div className="acts"><button className="btn wine" type="submit"><span>Save changes</span></button></div></div></form><form className="cp" onSubmit={pass} noValidate><div className="cph"><h2>Change password</h2></div><div className="cpb"><div className="fr2"><Field f={p} k="p1" l="Current password" type="password" autoComplete="current-password" /><Field f={p} k="p2" l="New password" type="password" autoComplete="new-password" /></div><div className="acts"><button className="btn line dk" type="submit"><span>Change password</span></button></div></div></form></>}
+      {note && <p className="okt" role="status">{note}</p>}</div></div></section></main>
+}

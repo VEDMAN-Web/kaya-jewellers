@@ -1,0 +1,1355 @@
+{
+ "products": [
+  {
+   "code": "KJ-N01",
+   "name": "Twin Parrot Necklace Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Bridal",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones",
+    "Green or mint stones",
+    "Red or pink stones"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Gold tone, white stones, green and pink wings",
+   "d": "Two stone-set parrots sit face to face on a leaf branch, with a flower and a single pink drop between them. The chain is a line of square white stones, and the earrings repeat one bird each. Made for a sangeet, an engagement or any evening that deserves a piece with a story.",
+   "wear": "A plain bodice lets the parrots do the talking. Pair it with a sangeet lehenga in green, ivory or dusty pink, and keep the bangles simple.",
+   "price": 1499,
+   "mrp": 1899,
+   "stock": 48,
+   "photos": [
+    "16a",
+    "16b"
+   ],
+   "velvet": 0,
+   "rank": 15
+  },
+  {
+   "code": "KJ-N02",
+   "name": "Peacock Choker Bridal Set",
+   "cat": "Necklaces",
+   "typ": "Choker or collar",
+   "occ": "Bridal",
+   "tone": [
+    "Antique or matte gold"
+   ],
+   "stone": [
+    "Red or pink stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Choker",
+    "Earrings",
+    "Maang tikka"
+   ],
+   "set": "Choker, earrings and maang tikka",
+   "look": "Antique gold tone, deep pink enamel, white stones",
+   "d": "A wide bridal choker built around a peacock, with deep pink feathers spreading to both sides and branches of white stones below. The set comes with flower earrings and a matching maang tikka, so a bride can wear one full look. The dori at the back adjusts to the neck.",
+   "wear": "Made for a bridal lehenga in deep red, maroon or rani pink. The maang tikka and earrings are part of the set, so nothing else is needed above the shoulders.",
+   "price": 2799,
+   "mrp": 3499,
+   "stock": 24,
+   "photos": [
+    "14a",
+    "14b"
+   ],
+   "velvet": 2,
+   "rank": 6
+  },
+  {
+   "code": "KJ-N03",
+   "name": "Elephant Pendant Bridal Set",
+   "cat": "Necklaces",
+   "typ": "Long set or mala",
+   "occ": "Bridal",
+   "tone": [
+    "Antique or matte gold"
+   ],
+   "stone": [
+    "Green or mint stones",
+    "Red or pink stones",
+    "Pearls and white beads"
+   ],
+   "box": [
+    "Long necklace",
+    "Earrings",
+    "Ring",
+    "Kada",
+    "Bracelet watch"
+   ],
+   "set": "Long necklace, earrings, ring, kada and bracelet watch",
+   "look": "Matte gold tone, green beads, pearl drops",
+   "d": "A complete bridal box in one design. The long necklace carries an elephant bar and a round carved pendant edged with pearl-look drops. Earrings, a ring, an openable kada and a bracelet watch follow the same pattern, so one box dresses you from ear to wrist.",
+   "wear": "Wear the long necklace alone over a heavy saree, or add a collar above it for the wedding day. The kada, ring and watch finish both hands.",
+   "price": 3499,
+   "mrp": 4299,
+   "stock": 12,
+   "photos": [
+    "13a",
+    "13b",
+    "box13"
+   ],
+   "velvet": 0,
+   "rank": 0
+  },
+  {
+   "code": "KJ-N04",
+   "name": "Pearl and Meena Collar Set",
+   "cat": "Necklaces",
+   "typ": "Choker or collar",
+   "occ": "Bridal",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Pearls and white beads",
+    "Red or pink stones",
+    "Green or mint stones"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Gold tone, white beads, peach enamel, red and green stones",
+   "d": "Four rows of white beads lead to a carved gold-tone centre with a red stone flower. Peach meena panels and long drops finish the collar. The mix of soft enamel and bright stones pairs well with both silk sarees and lehengas.",
+   "wear": "The collar sits close to the neck, so it suits a boat neck or a deep round neckline. Silk sarees in cream, peach or green pick up the meena work.",
+   "price": 1999,
+   "mrp": null,
+   "stock": 4,
+   "photos": [
+    "20a",
+    "20b",
+    "f20"
+   ],
+   "velvet": 3,
+   "rank": 3
+  },
+  {
+   "code": "KJ-N05",
+   "name": "Meenakari Crescent Long Set",
+   "cat": "Necklaces",
+   "typ": "Long set or mala",
+   "occ": "Bridal",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Pearls and white beads",
+    "Red or pink stones",
+    "Green or mint stones"
+   ],
+   "box": [
+    "Long necklace",
+    "Earrings"
+   ],
+   "set": "Long necklace and a pair of earrings",
+   "look": "Gold tone, ivory meena work, red and green dots",
+   "d": "Ivory beads, painted with tiny red and green flowers, run down to a crescent pendant and a carved panel with five drops. The earrings carry the same crescent. A long, traditional piece for weddings and festivals.",
+   "wear": "The long length falls well over a pleated saree or an anarkali. Ivory, red and green outfits match the small painted flowers.",
+   "price": 2199,
+   "mrp": 2699,
+   "stock": 36,
+   "photos": [
+    "01a",
+    "01b"
+   ],
+   "velvet": 0,
+   "rank": 9
+  },
+  {
+   "code": "KJ-N06",
+   "name": "Mint Stone Silver Tone Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Party",
+   "tone": [
+    "Silver tone"
+   ],
+   "stone": [
+    "Green or mint stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Silver tone, mint rectangles, white stones",
+   "d": "Mint green rectangles alternate with clusters of clear white stones in a silver-tone setting. It is the lightest-looking set in the range and works for receptions, cocktail evenings and anyone who does not wear yellow gold colours.",
+   "wear": "Made for pastel gowns, sarees in grey or mint, and evening outfits where a yellow gold colour would look too strong.",
+   "price": 1699,
+   "mrp": null,
+   "stock": 18,
+   "photos": [
+    "18a",
+    "18b",
+    "f18"
+   ],
+   "velvet": 4,
+   "rank": 8
+  },
+  {
+   "code": "KJ-N07",
+   "name": "Leaf Link Necklace Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Gold tone, white stones",
+   "d": "Open leaf shapes outlined in small white stones link around the neck and end in a double-frame drop. Matching earrings repeat the drop. A clean party-wear design that also suits family functions.",
+   "wear": "A small round neckline or a plain saree blouse shows the links best. It works with an evening gown too.",
+   "price": 1099,
+   "mrp": 1399,
+   "stock": 26,
+   "photos": [
+    "17a",
+    "17b",
+    "f17"
+   ],
+   "velvet": 2,
+   "rank": 11
+  },
+  {
+   "code": "KJ-N08",
+   "name": "Jali Drop Necklace Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Gold tone, jali cut work, white stones",
+   "d": "Small jali-cut panels, half open and half filled with white stones, hang between round solitaires. A polished gold-tone drop closes the centre. Light to look at and easy to match, it fits everyday festive wear.",
+   "wear": "Light enough for a kurta or a simple saree. Leave the neckline open so that the centre drop can be seen.",
+   "price": 999,
+   "mrp": null,
+   "stock": 30,
+   "photos": [
+    "19a",
+    "19b"
+   ],
+   "velvet": 2,
+   "rank": 22
+  },
+  {
+   "code": "KJ-N09",
+   "name": "Red and Green Drop Hasli Set",
+   "cat": "Necklaces",
+   "typ": "Hasli",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Red or pink stones",
+    "Green or mint stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Hasli necklace",
+    "Earrings"
+   ],
+   "set": "Hasli necklace and a pair of earrings",
+   "look": "Gold tone, ruby red and emerald green stones",
+   "d": "A slim ribbed hasli with seven hanging drops. Red and green stones framed in white alternate with flower-cut pieces, and the earrings carry the red stone. The chain and hook at the back make the length easy to adjust.",
+   "wear": "The slim hasli stands a little away from the fabric, so it suits a plain blouse in cream, black or deep green.",
+   "price": 949,
+   "mrp": 1199,
+   "stock": 60,
+   "photos": [
+    "09a",
+    "09b",
+    "f09"
+   ],
+   "velvet": 0,
+   "rank": 12
+  },
+  {
+   "code": "KJ-N10",
+   "name": "Mint and Pink Drop Hasli Set",
+   "cat": "Necklaces",
+   "typ": "Hasli",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Green or mint stones",
+    "Red or pink stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Hasli necklace",
+    "Earrings"
+   ],
+   "set": "Hasli necklace and a pair of earrings",
+   "look": "Gold tone, mint and blush pink stones",
+   "d": "The same slim hasli shape in softer colours. Mint and blush pink stones hang beside clear ovals, each with a thin border of white stones. It belongs with pastel outfits, from haldi mornings to day weddings.",
+   "wear": "Soft colours for haldi mornings and day weddings. Pair it with yellow, peach or pale blue.",
+   "price": 949,
+   "mrp": null,
+   "stock": 54,
+   "photos": [
+    "12a",
+    "12b",
+    "f12"
+   ],
+   "velvet": 1,
+   "rank": 2
+  },
+  {
+   "code": "KJ-N11",
+   "name": "Leaf Vine Necklace Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Red or pink stones",
+    "White or clear stones",
+    "Pearls and white beads"
+   ],
+   "box": [
+    "Necklace",
+    "Earrings"
+   ],
+   "set": "Necklace and a pair of earrings",
+   "look": "Gold tone, pink and white stones, pearl drops",
+   "d": "One side is a line of small pink-centred flowers. The other is a curved vine of plain, pink and white stone leaves that ends in a pearl-look drop. The uneven shape is a fresh change from the usual round set.",
+   "wear": "The two sides are different, so keep the hair to one side and let the leaf curve show. Good with an off-shoulder gown or a plain saree.",
+   "price": 1149,
+   "mrp": null,
+   "stock": 8,
+   "photos": [
+    "08a",
+    "08b"
+   ],
+   "velvet": 2,
+   "rank": 16
+  },
+  {
+   "code": "KJ-N12",
+   "name": "Sunburst Pendant Set",
+   "cat": "Necklaces",
+   "typ": "Necklace set",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Pendant and chain",
+    "Earrings",
+    "Ring"
+   ],
+   "set": "Pendant with chain, earrings and ring",
+   "look": "Gold tone with white stones",
+   "d": "Round and baguette-cut white stones spread out in rings, like a sunflower. The large pendant hangs on a rope chain and comes with matching earrings and a finger ring. It catches the light from across the room.",
+   "wear": "Let the pendant stand alone on a dark blouse or a plain gown. The ring and earrings carry the same circles of white stones.",
+   "price": 1299,
+   "mrp": 1599,
+   "stock": 22,
+   "photos": [
+    "15a",
+    "15b"
+   ],
+   "velvet": 3,
+   "rank": 18
+  },
+  {
+   "code": "KJ-N13",
+   "name": "Ghungroo Bead Mala Set",
+   "cat": "Necklaces",
+   "typ": "Long set or mala",
+   "occ": "Bridal",
+   "tone": [
+    "Antique or matte gold"
+   ],
+   "stone": [
+    "No stones"
+   ],
+   "box": [
+    "Mala necklace",
+    "Studs"
+   ],
+   "set": "Mala necklace and a pair of studs",
+   "look": "Matte antique gold tone, no stones",
+   "d": "Clusters of ghungroo beads form a full, rounded mala, with open-work beads leading up to a red and gold dori. Round spiral studs complete the set. There are no stones, so it pairs with almost any saree or kurti.",
+   "wear": "There is no stone to match, so it goes with almost any saree or kurti. The red and gold dori ties at the back.",
+   "price": 1749,
+   "mrp": null,
+   "stock": 16,
+   "photos": [
+    "07a",
+    "07b"
+   ],
+   "velvet": 4,
+   "rank": 20
+  },
+  {
+   "code": "KJ-N14",
+   "name": "Temple Pendant Mangalsutra",
+   "cat": "Necklaces",
+   "typ": "Mangalsutra",
+   "occ": "Bridal",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Black or brown beads",
+    "Red or pink stones",
+    "Green or mint stones"
+   ],
+   "box": [
+    "Mangalsutra",
+    "Earrings"
+   ],
+   "set": "Mangalsutra and a pair of earrings",
+   "look": "Gold tone, black beads, pink and green stones",
+   "d": "Three strands of black beads hold a broad temple-style pendant with carved borders, coloured stones and a fringe of gold-tone beads. Matching earrings make it a full bridal mangalsutra set.",
+   "wear": "The broad pendant suits a silk saree for puja, weddings and family functions.",
+   "price": 1499,
+   "mrp": null,
+   "stock": 40,
+   "photos": [
+    "11a",
+    "11b"
+   ],
+   "velvet": 3,
+   "rank": 5
+  },
+  {
+   "code": "KJ-N15",
+   "name": "Paisley Pendant Mangalsutra",
+   "cat": "Necklaces",
+   "typ": "Mangalsutra",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Black or brown beads",
+    "Red or pink stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Mangalsutra"
+   ],
+   "set": "Mangalsutra",
+   "look": "Gold tone, black beads, magenta and white stones",
+   "d": "A ribbed paisley pendant with a magenta drop at its heart and white stones curving down one side. The double row of black and gold-tone beads keeps it traditional, and its short length is right for daily wear.",
+   "wear": "Short enough for every day, with one magenta drop for colour. Wear it with a saree or a kurti.",
+   "price": 599,
+   "mrp": null,
+   "stock": 72,
+   "photos": [
+    "10a",
+    "10b",
+    "f10"
+   ],
+   "velvet": 4,
+   "rank": 17
+  },
+  {
+   "code": "KJ-N16",
+   "name": "Fan Pendant Mangalsutra",
+   "cat": "Necklaces",
+   "typ": "Mangalsutra",
+   "occ": "Everyday",
+   "tone": [
+    "Antique or matte gold"
+   ],
+   "stone": [
+    "Black or brown beads",
+    "Red or pink stones",
+    "White or clear stones"
+   ],
+   "box": [
+    "Mangalsutra"
+   ],
+   "set": "Mangalsutra",
+   "look": "Matte gold tone, black beads, one red stone",
+   "d": "A flat fan-shaped pendant with one red stone, six clear stones and a white border. Black beads run along both edges and into the double chain. Neat enough for the office and dressy enough for a function.",
+   "wear": "Flat and neat, so it sits well with an office shirt, a kurti or a saree.",
+   "price": 549,
+   "mrp": 699,
+   "stock": 66,
+   "photos": [
+    "06a",
+    "06b",
+    "f06"
+   ],
+   "velvet": 4,
+   "rank": 21
+  },
+  {
+   "code": "KJ-B01",
+   "name": "Two Tone Star Cut Bangle",
+   "cat": "Bangles",
+   "typ": "Bangle or kada",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone",
+    "Silver tone"
+   ],
+   "stone": [
+    "No stones"
+   ],
+   "box": [
+    "Bangle"
+   ],
+   "set": "Bangle",
+   "look": "Gold and silver tone",
+   "d": "A round bangle with gold-tone star lines cut over a brushed silver-tone base. With no stones to catch, it is a good daily piece. Works alone or stacked with plain bangles.",
+   "wear": "Wear it alone, or stack it with two plain bangles. The two tones match both gold and silver looks.",
+   "price": 349,
+   "mrp": null,
+   "stock": 90,
+   "photos": [
+    "05a",
+    "05b",
+    "f05"
+   ],
+   "velvet": 4,
+   "rank": 4
+  },
+  {
+   "code": "KJ-B02",
+   "name": "Warrior Motif Rudraksha Kada",
+   "cat": "Bangles",
+   "typ": "Bangle or kada",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Black or brown beads"
+   ],
+   "box": [
+    "Kada"
+   ],
+   "set": "Kada",
+   "look": "Polished gold tone, brown rudraksha-style beads",
+   "d": "A row of brown rudraksha-style beads runs between two polished bands, joined by a warrior head motif at the centre. A bold men's kada, traditional and made to stand out.",
+   "wear": "Bold enough on its own. It suits a kurta, a sherwani or a plain shirt.",
+   "price": 449,
+   "mrp": 549,
+   "stock": 34,
+   "photos": [
+    "03a",
+    "03b",
+    "f03"
+   ],
+   "velvet": 4,
+   "rank": 14
+  },
+  {
+   "code": "KJ-R01",
+   "name": "Greek Key Stone Bar Bracelet",
+   "cat": "Bracelets",
+   "typ": "Bracelet",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Bracelet"
+   ],
+   "set": "Bracelet",
+   "look": "Gold tone, black pattern, white stones",
+   "d": "Three bars packed with small white stones sit between round links with a black Greek key pattern. The look is dressy but simple, and it can be worn by men and women.",
+   "wear": "Slim and dressy, with a shirt cuff or with ethnic wear. Men and women can both wear it.",
+   "price": 499,
+   "mrp": null,
+   "stock": 28,
+   "photos": [
+    "02a",
+    "02b",
+    "f02"
+   ],
+   "velvet": 4,
+   "rank": 10
+  },
+  {
+   "code": "KJ-R02",
+   "name": "Black Strap Four Stone Bracelet",
+   "cat": "Bracelets",
+   "typ": "Bracelet",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Bracelet"
+   ],
+   "set": "Bracelet",
+   "look": "Gold tone plate, black strap",
+   "d": "Four square-set stones on a curved gold-tone plate, held by a smooth black strap. A metal fold-over clasp closes it. A simple, smart gift for him.",
+   "wear": "The black strap keeps it casual. Wear it with denim, a blazer or a plain kurta.",
+   "price": 449,
+   "mrp": null,
+   "stock": 0,
+   "photos": [
+    "04a",
+    "04b"
+   ],
+   "velvet": 3,
+   "rank": 23
+  },
+  {
+   "code": "KJ-E01",
+   "name": "Peacock Jhumka Earrings",
+   "cat": "Earrings",
+   "typ": "Jhumka",
+   "occ": "Bridal",
+   "tone": [
+    "Antique or matte gold"
+   ],
+   "stone": [
+    "Green or mint stones",
+    "Red or pink stones",
+    "Pearls and white beads"
+   ],
+   "box": [
+    "Earrings"
+   ],
+   "set": "Pair of earrings",
+   "look": "Antique gold tone, green and pink stones, pearl drops",
+   "d": "A tall peacock curve edged with white stones holds an open-work jhumka with a row of pink stones and pearl-look drops. Big enough to be worn without a necklace, so it suits garba nights and weddings.",
+   "wear": "Big enough to be worn without a necklace. Made for garba nights, weddings and festive sarees.",
+   "price": 649,
+   "mrp": 849,
+   "stock": 52,
+   "photos": [
+    "22a",
+    "22b",
+    "f22"
+   ],
+   "velvet": 4,
+   "rank": 1
+  },
+  {
+   "code": "KJ-E02",
+   "name": "Triple Hoop Crystal Earrings",
+   "cat": "Earrings",
+   "typ": "Hoops",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Earrings"
+   ],
+   "set": "Pair of earrings",
+   "look": "Gold tone, champagne crystal",
+   "d": "Three thin hoops in different sizes circle a single champagne crystal. A slim bar at the top keeps the shape modern. Good for western wear, office parties and dinners.",
+   "wear": "For western wear, office parties and plain evening dresses.",
+   "price": 299,
+   "mrp": null,
+   "stock": 120,
+   "photos": [
+    "23a",
+    "23b",
+    "f23"
+   ],
+   "velvet": 1,
+   "rank": 7
+  },
+  {
+   "code": "KJ-E03",
+   "name": "Pearl and Bar Drop Earrings",
+   "cat": "Earrings",
+   "typ": "Drop earrings",
+   "occ": "Party",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "Pearls and white beads",
+    "White or clear stones"
+   ],
+   "box": [
+    "Earrings"
+   ],
+   "set": "Pair of earrings",
+   "look": "Gold tone, pearl-look top, clear crystal",
+   "d": "A round pearl-look top leads to a clear rectangular crystal and three slim bars on fine chains. The bars move as you turn. A long style for evenings.",
+   "wear": "An evening pair. Tie the hair back so that the bars can move.",
+   "price": 349,
+   "mrp": null,
+   "stock": 75,
+   "photos": [
+    "24a",
+    "24b"
+   ],
+   "velvet": 2,
+   "rank": 13
+  },
+  {
+   "code": "KJ-E04",
+   "name": "Heart Drop Hoop Earrings",
+   "cat": "Earrings",
+   "typ": "Hoops",
+   "occ": "Everyday",
+   "tone": [
+    "Gold tone"
+   ],
+   "stone": [
+    "White or clear stones"
+   ],
+   "box": [
+    "Earrings"
+   ],
+   "set": "Pair of earrings",
+   "look": "Bright gold tone, white stones",
+   "d": "Small stone-lined hoops with a heart drop filled with white stones. They come fixed on a Kaya card, ready to give. An easy gift for birthdays, rakhi and Valentine's week.",
+   "wear": "A small pair for every day, for college, office and gifting.",
+   "price": 199,
+   "mrp": 249,
+   "stock": 140,
+   "photos": [
+    "21a",
+    "21b"
+   ],
+   "velvet": 0,
+   "rank": 19
+  }
+ ],
+ "settings": {
+  "business": {
+   "name": "Kaya Jewellery",
+   "person": "Vipul Patel",
+   "phone": "+91 95109 18044",
+   "whatsapp": "919510918044",
+   "email": "moltenmetal517@gmail.com",
+   "address": "Balaji Industrial Area, near Maldhari Railway Crossing, Gondal Road, Kothariya, Rajkot, Gujarat",
+   "legal": "Kaya Jewellery, a unit of Molten Metal",
+   "gst": ""
+  },
+  "shop": {
+   "free": 999,
+   "fee": 79,
+   "pack": 2,
+   "min": 3,
+   "max": 6,
+   "cod": true,
+   "codMax": 10000,
+   "hours": 48
+  },
+  "top": {
+   "on": true,
+   "lines": [
+    "Free delivery on orders of ₹999 or more",
+    "Cash on delivery available",
+    "Made, plated and checked in our own unit in Rajkot"
+   ]
+  },
+  "home": {
+   "sections": [
+    {
+     "k": "hero",
+     "on": true,
+     "h": "Bridal imitation jewellery, made in Rajkot",
+     "p": "Full sets for every function of the wedding, made in our own unit and sent straight to your door."
+    },
+    {
+     "k": "style",
+     "on": true,
+     "h": "Shop by style",
+     "p": ""
+    },
+    {
+     "k": "designs",
+     "on": true,
+     "h": "Pieces for her whole trousseau",
+     "p": "Choose the occasion first. The right piece follows."
+    },
+    {
+     "k": "box",
+     "on": true,
+     "h": "Five pieces, one bride",
+     "p": "One box dresses her from ear to wrist. The same carving, stones and pearl drops run through every piece, so nothing has to be matched later. Tap a piece to look closer."
+    },
+    {
+     "k": "wed",
+     "on": true,
+     "h": "One wedding, five functions",
+     "p": "A set for each one, so no two photos look the same."
+    },
+    {
+     "k": "worn",
+     "on": true,
+     "h": "How it looks when you wear it",
+     "p": "Velvet flatters everything. This is how the pieces sit on skin."
+    },
+    {
+     "k": "make",
+     "on": true,
+     "h": "From molten metal to your velvet box",
+     "p": "Six steps, all in our own unit on Gondal Road, Rajkot."
+    },
+    {
+     "k": "order",
+     "on": true,
+     "h": "From our unit to your door",
+     "p": ""
+    },
+    {
+     "k": "about",
+     "on": true,
+     "h": "Imitation jewellery manufacturer in Rajkot",
+     "p": "Kaya Jewellery is the imitation jewellery unit of Molten Metal on Gondal Road, Rajkot. We design, cast, polish, plate and set every piece ourselves, then send it straight to you. Jewellery shops and boutiques buy from us too. When you call us, you speak to the people who made the piece."
+    },
+    {
+     "k": "faq",
+     "on": true,
+     "h": "Before you buy",
+     "p": "The questions we hear most. If yours is not here, ask us on WhatsApp and the maker will answer."
+    },
+    {
+     "k": "invite",
+     "on": true,
+     "h": "The function is closer than you think",
+     "p": "Pick the set now, see it on with your outfit and have one thing less to worry about."
+    }
+   ],
+   "slides": [
+    {
+     "code": "KJ-N03",
+     "photo": "arch13",
+     "velvet": 0
+    },
+    {
+     "code": "KJ-N02",
+     "photo": "arch14",
+     "velvet": 2
+    },
+    {
+     "code": "KJ-N10",
+     "photo": "arch12",
+     "velvet": 1
+    },
+    {
+     "code": "KJ-N04",
+     "photo": "arch20",
+     "velvet": 3
+    }
+   ],
+   "secs": 6,
+   "sets": {
+    "Bridal": [
+     "KJ-N03",
+     "KJ-N02",
+     "KJ-E01",
+     "KJ-N14",
+     "KJ-N05",
+     "KJ-N04",
+     "KJ-N01",
+     "KJ-N13"
+    ],
+    "Party": [
+     "KJ-N06",
+     "KJ-N10",
+     "KJ-E02",
+     "KJ-N07",
+     "KJ-N09",
+     "KJ-E03",
+     "KJ-N11",
+     "KJ-N12"
+    ],
+    "Everyday": [
+     "KJ-N15",
+     "KJ-B01",
+     "KJ-R02",
+     "KJ-E04",
+     "KJ-N16",
+     "KJ-R01",
+     "KJ-B02",
+     "KJ-N08"
+    ]
+   },
+   "wed": [
+    {
+     "t": "Haldi",
+     "p": "Ghungroo bead mala and studs",
+     "photo": "07a",
+     "code": "KJ-N13"
+    },
+    {
+     "t": "Mehndi",
+     "p": "Red and green drop hasli",
+     "photo": "f09",
+     "code": "KJ-N09"
+    },
+    {
+     "t": "Sangeet",
+     "p": "Mint and pink drop hasli",
+     "photo": "f12",
+     "code": "KJ-N10"
+    },
+    {
+     "t": "Wedding",
+     "p": "Pearl and meena collar",
+     "photo": "f20",
+     "code": "KJ-N04"
+    },
+    {
+     "t": "Reception",
+     "p": "Leaf link necklace set",
+     "photo": "f17",
+     "code": "KJ-N07"
+    }
+   ],
+   "worn": [
+    {
+     "photo": "f10",
+     "code": "KJ-N15"
+    },
+    {
+     "photo": "f05",
+     "code": "KJ-B01"
+    },
+    {
+     "photo": "f06",
+     "code": "KJ-N16"
+    },
+    {
+     "photo": "f03",
+     "code": "KJ-B02"
+    },
+    {
+     "photo": "f02",
+     "code": "KJ-R01"
+    }
+   ]
+  },
+  "pages": {
+   "wholesale": {
+    "h": "Buy imitation jewellery wholesale, from the maker",
+    "p": "Running a shop, a boutique or an online store? Buy from the unit that makes the pieces. Tell us which designs you like and we reply with the rate, the metal and the plating for each one."
+   },
+   "about": {
+    "h": "Imitation jewellery makers in Rajkot",
+    "p": "We are a unit of Molten Metal on Gondal Road. We design, cast, polish, plate, set and pack our jewellery ourselves, and send it straight to the person who will wear it."
+   },
+   "contact": {
+    "h": "We are one message away",
+    "p": "Ask about a design, an order or a custom piece. Send the form and we reply by phone or email. If you would rather talk, call Vipul Patel directly."
+   }
+  },
+  "collections": {
+   "All": {
+    "velvet": 0,
+    "p": "Twenty-four designs, made in our own unit in Rajkot. Filter by style, occasion, price or stone, and find the one that goes with what you are wearing.",
+    "photos": [
+     "13a",
+     "22a",
+     "05a"
+    ]
+   },
+   "Necklaces": {
+    "velvet": 3,
+    "p": "Bridal chokers, long sets, hasli, mala and mangalsutra. Start here for a wedding, because the necklace decides everything else you wear with it.",
+    "photos": [
+     "20a",
+     "14a",
+     "11a"
+    ]
+   },
+   "Earrings": {
+    "velvet": 1,
+    "p": "Jhumka with pearl drops, slim hoops, long crystal drops and small everyday pairs. The easiest way to change a whole outfit, and the easiest gift to choose.",
+    "photos": [
+     "23a",
+     "22a",
+     "24a"
+    ]
+   },
+   "Bangles": {
+    "velvet": 2,
+    "p": "A two-tone bangle for every day and a rudraksha-style kada for men. Two strong shapes that catch the light and look right on their own.",
+    "photos": [
+     "05a",
+     "03a",
+     "05b"
+    ]
+   },
+   "Bracelets": {
+    "velvet": 4,
+    "p": "Stone bars, Greek key links and a black strap with a gold-tone plate. Made for gifting, and for days when you want something lighter on the wrist than a bangle.",
+    "photos": [
+     "02a",
+     "04a",
+     "02b"
+    ]
+   }
+  },
+  "filters": {
+   "cat": [
+    {
+     "t": "Necklaces",
+     "on": true
+    },
+    {
+     "t": "Earrings",
+     "on": true
+    },
+    {
+     "t": "Bangles",
+     "on": true
+    },
+    {
+     "t": "Bracelets",
+     "on": true
+    }
+   ],
+   "typ": [
+    {
+     "t": "Necklace set",
+     "on": true
+    },
+    {
+     "t": "Choker or collar",
+     "on": true
+    },
+    {
+     "t": "Hasli",
+     "on": true
+    },
+    {
+     "t": "Long set or mala",
+     "on": true
+    },
+    {
+     "t": "Mangalsutra",
+     "on": true
+    },
+    {
+     "t": "Jhumka",
+     "on": true
+    },
+    {
+     "t": "Hoops",
+     "on": true
+    },
+    {
+     "t": "Drop earrings",
+     "on": true
+    },
+    {
+     "t": "Bangle or kada",
+     "on": true
+    },
+    {
+     "t": "Bracelet",
+     "on": true
+    }
+   ],
+   "occ": [
+    {
+     "t": "Bridal",
+     "on": true
+    },
+    {
+     "t": "Party",
+     "on": true
+    },
+    {
+     "t": "Everyday",
+     "on": true
+    }
+   ],
+   "tone": [
+    {
+     "t": "Gold tone",
+     "on": true
+    },
+    {
+     "t": "Antique or matte gold",
+     "on": true
+    },
+    {
+     "t": "Silver tone",
+     "on": true
+    }
+   ],
+   "stone": [
+    {
+     "t": "White or clear stones",
+     "on": true
+    },
+    {
+     "t": "Red or pink stones",
+     "on": true
+    },
+    {
+     "t": "Green or mint stones",
+     "on": true
+    },
+    {
+     "t": "Pearls and white beads",
+     "on": true
+    },
+    {
+     "t": "Black or brown beads",
+     "on": true
+    },
+    {
+     "t": "No stones",
+     "on": true
+    }
+   ]
+  },
+  "faq": {
+   "home": [
+    [
+     "Is this real gold?",
+     "No. Everything here is imitation jewellery. It has the look and weight of gold work, but the base is a common metal and the colour comes from plating. We say so on every page."
+    ],
+    [
+     "How long will the colour last?",
+     "It depends on how you wear it. Keep it away from water, perfume and sweat, wipe it with a soft cloth and store it on its own, and the colour stays fresh much longer."
+    ],
+    [
+     "Can I pay when it arrives?",
+     "Yes. Choose cash on delivery at checkout. You can also pay by UPI, card, net banking or wallet."
+    ],
+    [
+     "How many days does delivery take?",
+     "We pack within two working days, and most cities get the parcel three to six days after that. You can follow it on the Track order page."
+    ],
+    [
+     "Can I return it?",
+     "No, we do not take returns or give refunds. If a piece reaches you damaged or wrong, report it within 48 hours with a photo and we put it right."
+    ],
+    [
+     "Do you sell in bulk to shops?",
+     "Yes. We are the maker, so jewellery shops and boutiques can buy from us at wholesale. Open the Wholesale page and send us a short form."
+    ]
+   ],
+   "product": [
+    [
+     "What exactly comes in the box?",
+     "Every piece listed above under the photos. If something is not listed there, it was used only for the photo."
+    ],
+    [
+     "Is the size adjustable?",
+     "Necklace sets have a dori or a chain with a hook at the back. For bangles and kada, please check the details above, or ask us on WhatsApp before you order."
+    ],
+    [
+     "How long will the colour last?",
+     "Plating changes in time, and water, perfume and sweat speed it up. Wear it last, take it off first and wipe it before you put it away."
+    ],
+    [
+     "Can I return this design?",
+     "No, we do not take returns or give refunds, so please check the photos and the pieces in the set first. T&C apply."
+    ],
+    [
+     "What if it reaches me damaged?",
+     "Report it from your order within 48 hours with a photo. We send the right piece, or return the amount if we cannot."
+    ]
+   ],
+   "wholesale": [
+    [
+     "How do I get your wholesale rates?",
+     "Fill the form on this page or message us on WhatsApp with the design codes. We reply with the rate for each one."
+    ],
+    [
+     "Is there a fixed minimum quantity?",
+     "No. We agree the minimum with you for each design, because it depends on the piece and on the finish you choose."
+    ],
+    [
+     "Can I see a sample first?",
+     "Yes. The quickest way is to order one piece from the website at the shop price. We will also tell you which samples are ready."
+    ],
+    [
+     "How do you check quality?",
+     "Every piece is checked by hand for finish, joints, locks and stone setting before it is packed."
+    ],
+    [
+     "Do you make new designs regularly?",
+     "New designs are added through the year. Message us and ask for the latest in the category you sell."
+    ]
+   ]
+  },
+  "policies": [
+   {
+    "t": "Shipping",
+    "slug": "shipping",
+    "s": [
+     {
+      "h": "Where we deliver",
+      "p": "We deliver to every PIN code in India that our courier partners serve. If yours is not covered, checkout tells you before you pay."
+     },
+     {
+      "h": "How long it takes",
+      "p": "We pack an order within two working days. Most cities then get it in three to six days, and far places can take up to nine."
+     },
+     {
+      "h": "Delivery charge",
+      "p": "Delivery is free when your order is ₹999 or more. Below that it is ₹79 for the whole order."
+     },
+     {
+      "h": "Following your parcel",
+      "p": "You get the courier name and tracking number by email when the parcel leaves us. You can also see every step on the Track order page."
+     },
+     {
+      "h": "If you are not at home",
+      "p": "The courier tries again on the next working day. After three tries the parcel comes back to us and we call you before doing anything else."
+     }
+    ]
+   },
+   {
+    "t": "Return policy",
+    "slug": "returns",
+    "s": [
+     {
+      "h": "No return, no refund",
+      "p": "We do not take back or refund a piece once the order is placed. Please look at the photos, the pieces in the set and the colour before you buy, and ask us on WhatsApp if you are unsure."
+     },
+     {
+      "h": "Damaged or wrong piece",
+      "p": "This is the one exception. If a piece reaches you damaged, or it is not the one you ordered, report it from your order within 48 hours of delivery with a photo. We send the right piece, or return the amount if we cannot."
+     },
+     {
+      "h": "Cancelling",
+      "p": "A cash on delivery order can be cancelled from your account until it is packed. An order that is already paid cannot be cancelled."
+     },
+     {
+      "h": "Why we work this way",
+      "p": "Jewellery is worn on the skin, and the plating can mark the first time it is used. Keeping pieces from coming back means the one you open is new."
+     }
+    ]
+   },
+   {
+    "t": "Privacy",
+    "slug": "privacy",
+    "s": [
+     {
+      "h": "What we keep",
+      "p": "Your name, phone number, email and address, and the orders you place. We need these to deliver to you and to help you later."
+     },
+     {
+      "h": "Payments",
+      "p": "Card and UPI details are typed on the payment company’s own secure page. We never see or store them."
+     },
+     {
+      "h": "Who sees it",
+      "p": "The courier gets your name, address and phone number. The payment company gets the order amount. Nobody else does, and we do not sell your details."
+     },
+     {
+      "h": "Visitor counts",
+      "p": "We count visits to see which pages and designs people like. This count does not carry your name."
+     },
+     {
+      "h": "Your choice",
+      "p": "You can change your details in your account at any time, or write to us to have your account deleted. We keep invoices for as long as the law asks."
+     }
+    ]
+   },
+   {
+    "t": "Terms",
+    "slug": "terms",
+    "s": [
+     {
+      "h": "About the jewellery",
+      "p": "Everything we sell is imitation jewellery. It is not gold, silver or any precious metal. Each product page names the colour, stones and pieces in the set."
+     },
+     {
+      "h": "Prices",
+      "p": "All prices are in Indian rupees and include taxes. The price at the time of your order is the price you pay."
+     },
+     {
+      "h": "Your order",
+      "p": "An order is confirmed when you see the order number. If a piece turns out to be out of stock we tell you and return what you paid for it."
+     },
+     {
+      "h": "Colours in photos",
+      "p": "We photograph the real piece. Screens differ, so the colour can look slightly lighter or darker in hand."
+     },
+     {
+      "h": "If something goes wrong",
+      "p": "Write or call us first and we will set it right. Any dispute falls under the courts of Rajkot, Gujarat."
+     },
+     {
+      "h": "Seller and grievance contact",
+      "p": "Kaya Jewellery, a unit of Molten Metal, Balaji Industrial Area, near Maldhari Railway Crossing, Gondal Road, Kothariya, Rajkot, Gujarat. Vipul Patel, +91 95109 18044, moltenmetal517@gmail.com."
+     }
+    ]
+   }
+  ],
+  "seo": {
+   "home": {
+    "t": "Imitation Jewellery Online, Made in Rajkot | Kaya Jewellery",
+    "d": "Buy bridal imitation necklace sets, mangalsutra, jhumka, bangles and bracelets online from the maker in Rajkot. Cash on delivery and free delivery above ₹999."
+   },
+   "collection": {
+    "t": "Imitation Jewellery Collection Online | Kaya Jewellery",
+    "d": "Shop 24 imitation jewellery designs from the maker in Rajkot: bridal necklace sets, chokers, hasli, mangalsutra, jhumka, bangles, kada and bracelets."
+   },
+   "wholesale": {
+    "t": "Imitation Jewellery Wholesale from the Maker, Rajkot | Kaya",
+    "d": "How to buy imitation jewellery in bulk from Kaya Jewellery, Rajkot. Send design codes on WhatsApp, agree rate, plating and quantity, and order."
+   },
+   "about": {
+    "t": "About Kaya Jewellery | Imitation Jewellery Unit of Molten Metal, Rajkot",
+    "d": "Kaya Jewellery is the imitation jewellery unit of Molten Metal, Rajkot. See how our pieces are designed, cast, plated, set with stones and checked."
+   },
+   "contact": {
+    "t": "Contact Kaya Jewellery, Rajkot",
+    "d": "Questions about a design or an order? Call or WhatsApp Kaya Jewellery in Rajkot on +91 95109 18044, or send the form."
+   }
+  },
+  "alerts": {
+   "order": true,
+   "enquiry": true,
+   "problem": true,
+   "low": true,
+   "mail": "moltenmetal517@gmail.com"
+  },
+  "messages": {
+   "reply": "Namaste {name}, this is Kaya Jewellery.",
+   "order": "Namaste {name}, your Kaya Jewellery order {order} is now at this stage: {stage}."
+  }
+ }
+}

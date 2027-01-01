@@ -1,0 +1,187 @@
+{
+ "parts": [
+  [
+   "neck",
+   "Necklace",
+   "Long, with an elephant bar and a round carved pendant.",
+   50,
+   67,
+   1.75
+  ],
+  [
+   "ear",
+   "Earrings",
+   "Round studs with a fringe of pearl drops.",
+   49.5,
+   34,
+   2.5
+  ],
+  [
+   "ring",
+   "Ring",
+   "Carved, with green and white stones on top.",
+   15,
+   86.5,
+   3
+  ],
+  [
+   "kada",
+   "Kada",
+   "Opens at the side, with a flower centre.",
+   86,
+   85,
+   2.7
+  ],
+  [
+   "watch",
+   "Bracelet watch",
+   "A working watch between carved flowers.",
+   50,
+   91,
+   2.1
+  ]
+ ],
+ "care": [
+  [
+   "dry",
+   "Keep it dry",
+   "Take it off before a bath, a swim or washing up. Water is hardest on plating."
+  ],
+  [
+   "spray",
+   "Perfume first",
+   "Put on perfume, cream and hairspray, let them dry, then wear the jewellery."
+  ],
+  [
+   "pouch",
+   "Store it on its own",
+   "Keep each piece in its own pouch, away from damp and from other jewellery."
+  ],
+  [
+   "cloth",
+   "Wipe it soft",
+   "Use a soft, dry cloth after wearing. Leave liquid cleaners out of it."
+  ]
+ ],
+ "prom": [
+  [
+   "metal",
+   "Honest about the metal",
+   "We say imitation out loud, and tell you the base metal and the plating when you ask."
+  ],
+  [
+   "clock",
+   "How long colour lasts",
+   "Care notes come with every design, so the gold colour stays fresh for longer."
+  ],
+  [
+   "check",
+   "Checked by hand",
+   "Every finish, joint, lock and stone is checked before a piece is packed."
+  ],
+  [
+   "truck",
+   "Packed to travel safely",
+   "Each piece sits in its own box. If it reaches you damaged, we put it right."
+  ]
+ ],
+ "steps": [
+  [
+   "s1",
+   "Design and sample",
+   "We draw the idea, fix the size and approve one sample first."
+  ],
+  [
+   "s2",
+   "Cutting and casting",
+   "Flat parts are stamped from sheet. Carved parts are cast in moulds."
+  ],
+  [
+   "s3",
+   "Filing and polishing",
+   "Rough edges are filed and polished, because plating shows everything."
+  ],
+  [
+   "s4",
+   "Plating and colour",
+   "The gold, silver or coloured finish goes on in our own unit."
+  ],
+  [
+   "s5",
+   "Stones and checking",
+   "Stones are set, and every lock and joint is checked by hand."
+  ],
+  [
+   "s6",
+   "Packing and dispatch",
+   "Pieces are packed so they never rub, then sent to your door."
+  ]
+ ],
+ "metals": [
+  [
+   "brass",
+   "Brass",
+   "Strong, and warm in colour by nature."
+  ],
+  [
+   "copper",
+   "Copper",
+   "Soft, so fine detail comes out clean."
+  ],
+  [
+   "zinc",
+   "Zinc alloy",
+   "Fills every corner of a carved mould."
+  ],
+  [
+   "alu",
+   "Aluminium",
+   "The lightest of the four, for big pieces."
+  ]
+ ],
+ "cal": [
+  [
+   "14a",
+   "Bridal chokers and long sets",
+   "Wedding season",
+   [
+    1,
+    2,
+    4,
+    5,
+    11,
+    12
+   ]
+  ],
+  [
+   "22a",
+   "Jhumka and bright stone sets",
+   "Navratri, then Diwali",
+   [
+    9,
+    10,
+    11
+   ]
+  ],
+  [
+   "10a",
+   "Mangalsutra, bangles, small earrings",
+   "Every season",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  ]
+ ],
+ "range": "The range covers necklace sets, chokers, hasli, mangalsutra, jhumka, hoops, bangles, kada and bracelets. Some buyers call it artificial jewellery and some call it fashion jewellery. Whichever name you use, every design has its own code, so you can always find it again."
+}

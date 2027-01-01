@@ -1,0 +1,34 @@
+// Makes the tables and puts in the first data. Safe to run again: it never overwrites what is already there.
+import fs from 'node:fs'
+import path from 'node:path'
+import { randomBytes, scryptSync } from 'node:crypto'
+import postgres from 'postgres'
+
+const here = import.meta.dirname
+const sql = postgres(process.env.DATABASE_URL, { onnotice: () => {} })
+const seed = JSON.parse(fs.readFileSync(path.join(here, 'seed.json'), 'utf8'))
+const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+await sql.unsafe(fs.readFileSync(path.join(here, 'schema.sql'), 'utf8'))
+
+const [{ n }] = await sql`select count(*)::int n from products`
+if (!n) {
+  for (const p of seed.products)
+    await sql`insert into products ${sql({
+      code: p.code, slug: slug(p.name + ' ' + p.code), name: p.name, cat: p.cat, typ: p.typ, occ: p.occ, tone: p.tone, stone: p.stone, box: p.box,
+      set_text: p.set, look: p.look, d: p.d, wear: p.wear, price: p.price, mrp: p.mrp, stock: p.stock, photos: p.photos, velvet: p.velvet, rank: p.rank, live: true,
+      seo_title: '', seo_desc: '' })}`
+  await sql`insert into coupons (code, kind, amount, min) values ('KAYA10', 'percent', 10, 999) on conflict do nothing`
+  console.log('Added', seed.products.length, 'designs')
+}
+for (const [key, value] of Object.entries(seed.settings)) await sql`insert into settings (key, value) values (${key}, ${sql.json(value)}) on conflict do nothing`
+
+const [{ s }] = await sql`select count(*)::int s from staff`
+if (!s && process.env.OWNER_LOGIN) {
+  const pass = process.env.OWNER_PASS || randomBytes(9).toString('base64url')
+  const salt = randomBytes(16)
+  await sql`insert into staff (name, login, pass, role) values (${process.env.OWNER_NAME || 'Owner'}, ${process.env.OWNER_LOGIN.toLowerCase()}, ${salt.toString('hex') + ':' + scryptSync(pass, salt, 64).toString('hex')}, 'Owner')`
+  if (!process.env.OWNER_PASS && process.env.OWNER_FILE) fs.writeFileSync(process.env.OWNER_FILE, pass + '\n', { mode: 0o600 })
+  console.log('Added the owner login', process.env.OWNER_LOGIN)
+}
+await sql.end()
