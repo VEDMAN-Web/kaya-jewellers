@@ -68,7 +68,13 @@ server {
         proxy_read_timeout 60s;
     }
 }
+server {
+    listen 80;
+    server_name ${HOST/./-admin.};
+    location / { return 302 https://$HOST/admin; }
+}
 N
 ln -sfn /etc/nginx/sites-available/kaya /etc/nginx/sites-enabled/kaya
 nginx -t && systemctl reload nginx
-echo "Ready on http://$HOST"
+certbot --nginx -n --redirect -d "$HOST" -d "${HOST/./-admin.}"
+echo "Ready on https://$HOST"
