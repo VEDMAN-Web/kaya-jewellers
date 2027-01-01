@@ -42,3 +42,10 @@ Courier booking, SMS login, a mobile app, other languages. Each can be added lat
 Steps 1 to 9 are done. Shopping journey 99 checks, admin panel 193 checks, safety and last-piece race 29 checks, all passed on computer and phone size. Scrolling stays at 60 frames a second on every page, also on a processor four times slower. Live at https://kaya.143-244-141-17.sslip.io.
 
 Still needed from the client: real prices and stock, Razorpay keys, mailbox app password, GST number, and a last look at the names and policy words.
+
+## New shop look, 2 January 2027
+The client liked a dark, quiet, photo-led look more than the first bridal one. Only the shop's look changed: the admin, orders, payments, data and server are the same.
+- `src/styles/night.css` and `type.css` hold the whole look. Fonts: Italiana for headings, Albert Sans for the rest.
+- First screen: folds of velvet (`Hero` in `bits.tsx`). One photo is open, three wait beside it. Square photos work best.
+- The cloth colour chosen in admin sets the glow behind a slide, a page top or a product.
+- The first look is kept in git under the tag `first-look`.

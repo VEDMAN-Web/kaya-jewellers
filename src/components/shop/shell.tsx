@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Frame, Ic, Logo, None, Pic } from '../ui'
+import { Ic, Logo, None, Pic } from '../ui'
 import { inr, word } from '@/lib/words'
 import type { Mini } from '@/lib/types'
 import { AddBtn, link, Price } from './card'
@@ -42,7 +42,7 @@ function Drawer({ free }: { free: number }) {
     {tab === 'cart' ? <><div className="ls">
       {!cart.length && <None h="Your cart is empty" p="Pick something you love and it will wait for you here."><Link className="btn line" href="/collection" onClick={shut}><span>Shop all designs</span></Link></None>}
       {cart.map((l) => <div className="it" key={l.c}><Pic n={l.photo} sizes="58px" /><div><Link href={link(l)} onClick={shut}><b>{l.name}</b></Link><div className="iq">{l.stock ? <Qty c={l.c} n={l.n} name={l.name} max={l.stock} /> : <span className="er">Sold out</span>}<strong>{inr(l.price * l.n)}</strong></div></div><button className="xb" type="button" aria-label={'Remove ' + l.name + ' from your cart'} onClick={() => drop(l.c)}><Ic n="x" /></button></div>)}
-    </div>{cart.length > 0 && <div className="de"><FreeBar sub={sub} free={free} /><p className="tot"><span>{word(n, 'piece', 'pieces')}</span><b>{inr(sub)}</b></p><Link className="btn gold" href="/checkout" onClick={shut}><span>Checkout</span></Link><Link className="lk dk" href="/cart" onClick={shut}>View cart</Link></div>}</>
+    </div>{cart.length > 0 && <div className="de"><FreeBar sub={sub} free={free} /><p className="tot"><span>{word(n, 'piece', 'pieces')}</span><b>{inr(sub)}</b></p><Link className="btn gold" href="/checkout" onClick={shut}><span>Checkout</span></Link><Link className="lk" href="/cart" onClick={shut}>View cart</Link></div>}</>
     : <div className="ls">{!saved.length && <None h="No saved designs yet" p="Tap the heart on any design to keep it here for later." />}
       {list.map((p) => <div className="it" key={p.code}><Pic n={p.photos[0]} sizes="58px" /><div><Link href={link(p)} onClick={shut}><b>{p.name}</b></Link><div className="iq"><AddBtn p={p} cls="mv" /><strong>{inr(p.price)}</strong></div></div><button className="xb" type="button" aria-label={'Remove ' + p.name + ' from saved designs'} onClick={() => heart(p.code)}><Ic n="x" /></button></div>)}</div>}
   </aside>
@@ -61,14 +61,14 @@ function Find() {
   return <div className={'find' + (open ? ' open' : '')} role="dialog" aria-label="Search designs" aria-hidden={!open}><div className="w">
     <form className="fb1" onSubmit={(e) => { e.preventDefault(); if (q.trim()) all() }}><label className="srch"><Ic n="look" /><span className="vh">Search designs</span><input type="search" placeholder="Search jhumka, choker, KJ-N03" value={q} onChange={(e) => setQ(e.target.value)} /></label><button className="xb" type="button" aria-label="Close search" onClick={shut}><Ic n="x" /></button></form>
     {!q.trim() && <div className="hin"><span>Try</span>{['Choker', 'Jhumka', 'Mangalsutra', 'Hasli', 'Kada', 'Pearl'].map((t) => <button className="chip" type="button" key={t} onClick={() => { setQ(t); focus('.find input') }}>{t}</button>)}</div>}
-    {r.q && <div className="fr1"><p><b>{r.n ? word(r.n, 'design', 'designs') + ' found' : 'No design matches that yet'}</b>{r.n > 0 && <button className="lk dk" type="button" onClick={all}>See all</button>}</p><ul>{r.list.map((p) => <li key={p.code}><Link href={link(p)} onClick={shut}><Pic n={p.photos[0]} sizes="64px" /><span><b>{p.name}</b><em>{inr(p.price)}</em></span></Link></li>)}</ul></div>}
+    {r.q && <div className="fr1"><p><b>{r.n ? word(r.n, 'design', 'designs') + ' found' : 'No design matches that yet'}</b>{r.n > 0 && <button className="lk" type="button" onClick={all}>See all</button>}</p><ul>{r.list.map((p) => <li key={p.code}><Link href={link(p)} onClick={shut}><Pic n={p.photos[0]} sizes="64px" /><span><b>{p.name}</b><em>{inr(p.price)}</em></span></Link></li>)}</ul></div>}
   </div></div>
 }
 function Quick() {
   const open = ui.use((s) => s.open === 'quick'), p = ui.use((s) => s.quick)
   return <div className={'qvw' + (open ? ' open' : '')} role="dialog" aria-label="Quick view" aria-hidden={!open}>{p && <div className="qin"><button className="xb" type="button" aria-label="Close quick view" onClick={shut}><Ic n="x" /></button>
     <div className="qim"><Pic n={p.photos[0]} alt={p.name + ', ' + p.look} sizes="330px" />{p.photos[1] && <Pic n={p.photos[1]} sizes="330px" />}</div>
-    <div className="qtx"><h2>{p.name}</h2><p className="sku"><span>{p.code}</span><span>{p.typ}</span></p><Price p={p} big /><p className="j">{p.d}</p><dl><div><dt>In the set</dt><dd>{p.set_text}</dd></div><div><dt>Colour and look</dt><dd>{p.look}</dd></div></dl><div className="acts"><AddBtn p={p} cls="btn wine" /><Link className="lk dk" href={link(p)} onClick={shut}>See full details</Link></div></div></div>}</div>
+    <div className="qtx"><h2>{p.name}</h2><p className="sku"><span>{p.code}</span><span>{p.typ}</span></p><Price p={p} big /><p className="j">{p.d}</p><dl><div><dt>In the set</dt><dd>{p.set_text}</dd></div><div><dt>Colour and look</dt><dd>{p.look}</dd></div></dl><div className="acts"><AddBtn p={p} cls="btn gold" /><Link className="lk" href={link(p)} onClick={shut}>See full details</Link></div></div></div>}</div>
 }
 function Toast() {
   const t = ui.use((s) => s.toast), on = ui.use((s) => s.said && !s.open)
@@ -77,7 +77,7 @@ function Toast() {
 
 /** Everything that floats over the page, and the small engine for reveals and page changes. */
 export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t: string; href: string; photo: string }[]; free: number; children: ReactNode }) {
-  const path = usePathname(), open = ui.use((s) => s.open), n = shop.use(count), root = useRef<HTMLDivElement>(null), stick = useRef<HTMLDivElement>(null), [swap, setSwap] = useState(false), [tone, setTone] = useState('v4'), last = useRef(0)
+  const path = usePathname(), open = ui.use((s) => s.open), n = shop.use(count), root = useRef<HTMLDivElement>(null), stick = useRef<HTMLDivElement>(null), [swap, setSwap] = useState(false), last = useRef(0)
 
   useEffect(() => {
     load()
@@ -97,7 +97,6 @@ export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t
   useEffect(() => {
     shut()
     const el = root.current!, wait = setTimeout(() => setSwap(false), Math.max(0, 170 - (Date.now() - last.current)))
-    setTone(/\bv\d\b/.exec(el.querySelector('.T')?.className || '')?.[0] || 'v4')
     let old = false
     try { old = !!localStorage.getItem('k_old'); localStorage.setItem('k_old', '1') } catch {}
     tell({ kind: 'open', code: el.querySelector<HTMLElement>('[data-code]')?.dataset.code, ref: history.length > 1 && performance.now() > 9000 ? '' : document.referrer, back: old })
@@ -121,15 +120,14 @@ export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t
   }
   return <div className="K" id="top" ref={root} onClickCapture={leave}>
     {children}
-    <div className={tone}>
+    <div>
       <div className="stick" ref={stick}><div className="w bar">{nav}</div></div>
       <nav className="tabs" aria-label="Quick links"><Link href="/"><Ic n="home" /><span>Home</span></Link><Link href="/collection"><Ic n="grid" /><span>Shop</span></Link><button className="tl" type="button" onClick={() => ui.set({ open: 'bag', tab: 'cart' })}><Ic n="bag" /><span>Cart</span><b>{n}</b></button><Link href="/account"><Ic n="user" /><span>Account</span></Link></nav>
       <Toast />
       <div className={'veil' + (open ? ' open' : '')} onClick={shut} />
       <nav className={'drw left' + (open === 'menu' ? ' open' : '')} aria-label="Phone menu" aria-hidden={open !== 'menu'}><div className="dh"><Logo w={140} /><button className="xb" type="button" aria-label="Close menu" onClick={shut}><Ic n="x" /></button></div><div className="mm">{cats.map((c) => <Link key={c.t} href={c.href} onClick={shut}><Pic n={c.photo} sizes="48px" /><span>{c.t}</span></Link>)}</div>{[['All designs', '/collection'], ['Wholesale', '/wholesale'], ['About', '/about'], ['Contact', '/contact'], ['Track order', '/track'], ['My account', '/account']].map(([t, h]) => <Link key={h} href={h} onClick={shut}>{t}</Link>)}</nav>
       <Drawer free={free} /><Find /><Quick />
-      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true"><Ic n="lotus" /></div>
+      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true"><img src="/mark-gold.svg" width={34} height={37} alt="" /></div>
     </div>
   </div>
 }
-export { Frame }

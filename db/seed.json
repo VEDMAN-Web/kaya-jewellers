@@ -856,27 +856,27 @@
    "slides": [
     {
      "code": "KJ-N03",
-     "photo": "arch13",
+     "photo": "13a",
      "velvet": 0
     },
     {
      "code": "KJ-N02",
-     "photo": "arch14",
+     "photo": "14a",
      "velvet": 2
     },
     {
      "code": "KJ-E01",
-     "photo": "arch22",
+     "photo": "22g",
      "velvet": 5
     },
     {
      "code": "KJ-N10",
-     "photo": "arch12",
+     "photo": "12a",
      "velvet": 1
     },
     {
      "code": "KJ-N04",
-     "photo": "arch20",
+     "photo": "20a",
      "velvet": 3
     }
    ],
@@ -916,7 +916,7 @@
    "wed": [
     {
      "t": "Haldi",
-     "p": "Ghungroo bead mala and studs",
+     "p": "Ghungroo mala and studs",
      "photo": "07a",
      "code": "KJ-N13"
     },

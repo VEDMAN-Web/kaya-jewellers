@@ -31,6 +31,14 @@ if (!done.gold) {
   await sql`update settings set value = ${sql.json(home)} where key = 'home'`
   await sql`update settings set value = value || '{"gold": true}' where key = 'changes'`
 }
+if (!done.night) {
+  // The new home page opens with square photos.
+  const [{ value: home }] = await sql`select value from settings where key = 'home'`, square = { arch13: '13a', arch14: '14a', arch22: '22g', arch12: '12a', arch20: '20a' }
+  home.slides = home.slides.map((x) => ({ ...x, photo: square[x.photo] || x.photo }))
+  home.wed.forEach((x) => { if (x.p === 'Ghungroo bead mala and studs') x.p = 'Ghungroo mala and studs' })
+  await sql`update settings set value = ${sql.json(home)} where key = 'home'`
+  await sql`update settings set value = value || '{"night": true}' where key = 'changes'`
+}
 
 const [{ s }] = await sql`select count(*)::int s from staff`
 if (!s && process.env.OWNER_LOGIN) {

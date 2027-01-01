@@ -10,5 +10,5 @@ export async function generateMetadata({ params }: P): Promise<Metadata> { const
 export default async function Policy({ params }: P) {
   const { slug } = await params, { policies, business: b } = await settings(), x = policies.find((p) => p.slug === slug)
   if (!x) notFound()
-  return <Page v={3} name="Policy"><Top v={3} cls="slim" crumbs={[[x.t]]} /><main><section className="sec ivory first tight"><div className="w plg"><nav className="an2" aria-label="Policies">{policies.map((p) => <Link key={p.slug} href={'/policy/' + p.slug} aria-current={p.slug === slug ? 'page' : undefined}>{p.t}</Link>)}</nav><article><h1>{x.t}</h1>{x.s.map((s) => <div key={s.h}><h2>{s.h}</h2><p className="j">{s.p}</p></div>)}<p className="nt">Questions? Call {b.person} on {b.phone}.</p></article></div></section></main></Page>
+  return <Page name="Policy"><Top v={0} cls="slim" crumbs={[[x.t]]} /><main><section className="sec tight"><div className="w plg"><nav className="an2" aria-label="Policies">{policies.map((p) => <Link key={p.slug} href={'/policy/' + p.slug} aria-current={p.slug === slug ? 'page' : undefined}>{p.t}</Link>)}</nav><article><h1>{x.t}</h1>{x.s.map((s) => <div key={s.h}><h2>{s.h}</h2><p className="j">{s.p}</p></div>)}<p className="nt">Questions? Call {b.person} on {b.phone}.</p></article></div></section></main></Page>
 }
