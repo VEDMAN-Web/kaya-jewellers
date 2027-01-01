@@ -5,7 +5,7 @@ set -euo pipefail
 : "${HOST:?}" "${PORT:?}" "${REPO:?}" "${NODE:?}"
 B=/srv/kaya; export PATH=$NODE:$PATH
 ss -ltn | grep -q ":$PORT " && ! systemctl is-active -q kaya && { echo "Port $PORT is busy"; exit 1; }
-command -v psql >/dev/null || { apt-get update -qq; DEBIAN_FRONTEND=noninteractive apt-get install -y -qq postgresql >/dev/null; }
+command -v psql >/dev/null || { apt-get update -qq; DEBIAN_FRONTEND=noninteractive NEEDRESTART_SUSPEND=1 NEEDRESTART_MODE=l apt-get install -y -qq postgresql >/dev/null; }
 id kaya >/dev/null 2>&1 || useradd --system --home-dir $B --shell /usr/sbin/nologin kaya
 mkdir -p $B/media $B/releases; chown kaya:kaya $B/media; echo "$NODE" > $B/node-path; echo "$PORT" > $B/port
 if [ ! -f $B/env ]; then
