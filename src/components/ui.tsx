@@ -18,7 +18,7 @@ export function Pic({ n, alt = '', sizes = '(max-width: 920px) 46vw, 262px', cla
   const [w, h] = size(n)
   return <img src={photo(n, 640)} srcSet={photoSet(n)} sizes={sizes} width={w} height={h} alt={alt} className={className} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" draggable={false} />
 }
-export const Logo = ({ w = 160 }: { w?: number }) => <img src="/logo-gold.svg" width={w} height={Math.round(w * 0.306)} alt="Kaya Jewellery" />
+export const Logo = ({ w = 160 }: { w?: number }) => <img src="/logo-deep.svg" width={w} height={Math.round(w * 0.306)} alt="Kaya Jewellery" />
 /** A heading whose words rise one after the other. */
 export const Wd = ({ t, as: T = 'h2' }: { t: string; as?: 'h1' | 'h2' }) => <T className="wds">{t.split(/\s+/).map((w, i) => <span key={i}><span className="wd" style={{ '--i': i }}><span>{w}</span></span>{' '}</span>)}</T>
 export const Hd = ({ h, p }: { h: string; p?: string }) => <div className="hd"><Wd t={h} />{p && <p className="sub rv">{p}</p>}</div>

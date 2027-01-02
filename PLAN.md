@@ -44,8 +44,8 @@ Steps 1 to 9 are done. Shopping journey 99 checks, admin panel 193 checks, safet
 Still needed from the client: real prices and stock, Razorpay keys, mailbox app password, GST number, and a last look at the names and policy words.
 
 ## New shop look, 2 January 2027
-The client liked a dark, quiet, photo-led look more than the first bridal one. Only the shop's look changed: the admin, orders, payments, data and server are the same.
-- `src/styles/night.css` and `type.css` hold the whole look. Fonts: Italiana for headings, Albert Sans for the rest.
+The client wanted a quieter, photo-led look than the first bridal one. A dark version was tried and turned down the same day, so the shop is light: pearl ground, soft blush, champagne and sage shades that merge, gold buttons, crisp photos. Only the shop's look changed: the admin, orders, payments, data and server are the same.
+- `src/styles/shop.css` and `type.css` hold the whole look. Fonts: Italiana for headings, Albert Sans for the rest.
 - First screen: folds of velvet (`Hero` in `bits.tsx`). One photo is open, three wait beside it. Square photos work best.
-- The cloth colour chosen in admin sets the glow behind a slide, a page top or a product.
-- The first look is the version at commit `95bf3e5`.
+- The cloth colour chosen in admin sets the soft tint behind a slide, a page top or a product.
+- Older looks: the first one is commit `95bf3e5`, the dark one is commit `ac67694`.

@@ -1,13 +1,13 @@
 import type { Viewport } from 'next'
 import type { ReactNode } from 'react'
 import '@/styles/type.css'
-import '@/styles/night.css'
+import '@/styles/shop.css'
 import { catsOf, Nav } from '@/components/shop/frame'
 import { Shell } from '@/components/shop/shell'
 import { products, settings } from '@/lib/data'
 
 export const revalidate = 600
-export const viewport: Viewport = { themeColor: '#0B2A1F', colorScheme: 'dark' }
+export const viewport: Viewport = { themeColor: '#FBF8F6', colorScheme: 'light' }
 export default async function Layout({ children }: { children: ReactNode }) {
   const [s, all] = await Promise.all([settings(), products()]), b = s.business
   const org = { '@context': 'https://schema.org', '@type': 'JewelryStore', name: b.name, url: process.env.SITE_URL, telephone: b.phone, email: b.email, image: `${process.env.SITE_URL}/img/13a-640.webp`, address: { '@type': 'PostalAddress', streetAddress: b.address, addressLocality: 'Rajkot', addressRegion: 'Gujarat', addressCountry: 'IN' } }

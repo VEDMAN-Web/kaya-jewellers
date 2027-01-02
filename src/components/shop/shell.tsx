@@ -127,7 +127,7 @@ export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t
       <div className={'veil' + (open ? ' open' : '')} onClick={shut} />
       <nav className={'drw left' + (open === 'menu' ? ' open' : '')} aria-label="Phone menu" aria-hidden={open !== 'menu'}><div className="dh"><Logo w={140} /><button className="xb" type="button" aria-label="Close menu" onClick={shut}><Ic n="x" /></button></div><div className="mm">{cats.map((c) => <Link key={c.t} href={c.href} onClick={shut}><Pic n={c.photo} sizes="48px" /><span>{c.t}</span></Link>)}</div>{[['All designs', '/collection'], ['Wholesale', '/wholesale'], ['About', '/about'], ['Contact', '/contact'], ['Track order', '/track'], ['My account', '/account']].map(([t, h]) => <Link key={h} href={h} onClick={shut}>{t}</Link>)}</nav>
       <Drawer free={free} /><Find /><Quick />
-      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true"><img src="/mark-gold.svg" width={34} height={37} alt="" /></div>
+      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true"><img src="/mark-deep.svg" width={34} height={37} alt="" /></div>
     </div>
   </div>
 }
