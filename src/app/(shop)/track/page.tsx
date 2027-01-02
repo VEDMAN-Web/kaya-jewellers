@@ -4,5 +4,5 @@ import { Find } from './view'
 
 export const metadata: Metadata = { title: 'Track Your Order | Kaya Jewellery', description: 'See where your Kaya Jewellery parcel is with your order number and mobile number.', alternates: { canonical: '/track' } }
 export default function P() {
-  return <Page name="Track"><Top v={2} cls="low" crumbs={[['Track order']]} h="Where is my order?" p="Type the order number from your email and the mobile number you gave at checkout." photos={['17a']} /><main><Find /></main></Page>
+  return <Page name="Track"><Top v={2} cls="low" crumbs={[['Track order']]} h="Where is my order?" p="Type the order number from your email and the mobile number you gave at checkout." photos={['17a', '05a', '22a']} /><main><Find /></main></Page>
 }

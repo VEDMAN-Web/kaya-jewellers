@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { Ic, Logo, None, Pic } from '../ui'
 import { inr, word } from '@/lib/words'
 import type { Mini } from '@/lib/types'
@@ -96,19 +96,24 @@ export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t
 
   useEffect(() => {
     shut()
-    const el = root.current!, wait = setTimeout(() => setSwap(false), Math.max(0, 170 - (Date.now() - last.current)))
     let old = false
     try { old = !!localStorage.getItem('k_old'); localStorage.setItem('k_old', '1') } catch {}
-    tell({ kind: 'open', code: el.querySelector<HTMLElement>('[data-code]')?.dataset.code, ref: history.length > 1 && performance.now() > 9000 ? '' : document.referrer, back: old })
+    tell({ kind: 'open', code: root.current!.querySelector<HTMLElement>('[data-code]')?.dataset.code, ref: history.length > 1 && performance.now() > 9000 ? '' : document.referrer, back: old })
+  }, [path])
+
+  // Runs before the new page is drawn, so reveals start with the page change and the small header never hangs over it.
+  useLayoutEffect(() => {
+    const el = root.current!, s = stick.current!, wait = setTimeout(() => setSwap(false), Math.max(0, 260 - (Date.now() - last.current)))
+    s.style.transition = 'none'; s.classList.remove('show'); requestAnimationFrame(() => { s.style.transition = '' })
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }), { rootMargin: '0px 0px 4% 0px' })
     const seen = new WeakSet<Element>(), scan = () => el.querySelectorAll('.rv,.wds').forEach((x) => { if (!seen.has(x)) { seen.add(x); io.observe(x) } })
     scan()
     let f = 0
     const mo = new MutationObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(scan) })
     mo.observe(el, { childList: true, subtree: true })
-    const top = el.querySelector('.hero,.band'), so = new IntersectionObserver((es) => { const e = es[es.length - 1]; stick.current?.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0) }, { rootMargin: '-64px 0px 0px 0px' })
+    const top = el.querySelector('.hero,.band'), so = new IntersectionObserver((es) => { const e = es[es.length - 1]; s.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0) }, { rootMargin: '-64px 0px 0px 0px' })
     if (top) so.observe(top)
-    return () => { clearTimeout(wait); io.disconnect(); mo.disconnect(); so.disconnect(); cancelAnimationFrame(f); stick.current?.classList.remove('show') }
+    return () => { clearTimeout(wait); io.disconnect(); mo.disconnect(); so.disconnect(); cancelAnimationFrame(f) }
   }, [path])
 
   useEffect(() => { const b = document.documentElement; b.style.overflow = open && open !== 'find' ? 'hidden' : ''; return () => { b.style.overflow = '' } }, [open])
@@ -127,7 +132,7 @@ export function Shell({ nav, cats, free, children }: { nav: ReactNode; cats: { t
       <div className={'veil' + (open ? ' open' : '')} onClick={shut} />
       <nav className={'drw left' + (open === 'menu' ? ' open' : '')} aria-label="Phone menu" aria-hidden={open !== 'menu'}><div className="dh"><Logo w={140} /><button className="xb" type="button" aria-label="Close menu" onClick={shut}><Ic n="x" /></button></div><div className="mm">{cats.map((c) => <Link key={c.t} href={c.href} onClick={shut}><Pic n={c.photo} sizes="48px" /><span>{c.t}</span></Link>)}</div>{[['All designs', '/collection'], ['Wholesale', '/wholesale'], ['About', '/about'], ['Contact', '/contact'], ['Track order', '/track'], ['My account', '/account']].map(([t, h]) => <Link key={h} href={h} onClick={shut}>{t}</Link>)}</nav>
       <Drawer free={free} /><Find /><Quick />
-      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true"><img src="/mark-deep.svg" width={34} height={37} alt="" /></div>
+      <div className={'swap' + (swap ? ' on' : '')} aria-hidden="true" />
     </div>
   </div>
 }

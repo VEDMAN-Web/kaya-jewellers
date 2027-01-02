@@ -1,6 +1,6 @@
 import Link from 'next/link'
-import type { ReactNode } from 'react'
-import { Ic, Logo, Melt, Pic, Wd } from '../ui'
+import { ViewTransition, type ReactNode } from 'react'
+import { Fan, Ic, Logo, Pic, Wd } from '../ui'
 import { Burger, HeadBtns } from './shell'
 import { products, settings } from '@/lib/data'
 import { photo } from '@/lib/words'
@@ -30,12 +30,12 @@ export async function Bar() {
   return <div className={'ann n' + lines.length}><div className="w"><p>{top.on && lines.map((t, i) => <span key={i} className={'a' + i}>{t}</span>)}</p><Link href="/track">Track your order</Link></div></div>
 }
 type TopProps = { v: number; now?: string; cls?: string; crumbs?: [string, string?][]; h?: string; p?: string; photos?: string[]; acts?: ReactNode; right?: ReactNode; children?: ReactNode }
-/** The top of every inner page: a glow in the colour of the cloth, and one photo that melts into it. */
+/** The top of every inner page: a glow in the colour of the cloth, a short title and a fan of small photos. */
 export function Top({ v, now, cls = '', crumbs, h, p, photos, acts, right, children }: TopProps) {
-  return <><Bar /><section className={'band ' + cls}><i className={'bg v' + v} aria-hidden="true" />{photos?.[0] && <Melt n={photos[0]} />}<header className="w bar"><Nav now={now} /></header>
-    {children || <div className="w bg2"><div className="bt">{crumbs && <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link>{crumbs.map(([t, href]) => href ? <Link key={t} href={href}>{t}</Link> : <span key={t}>{t}</span>)}</nav>}{h && <Wd as="h1" t={h} />}{p && <p className="j">{p}</p>}{acts && <div className="acts">{acts}</div>}</div>{right}</div>}</section></>
+  return <><Bar /><section className={'band ' + cls}><i className={'bg v' + v} aria-hidden="true" /><header className="w bar"><Nav now={now} /></header>
+    {children || <div className="w bg2"><div className="bt">{crumbs && <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link>{crumbs.map(([t, href]) => href ? <Link key={t} href={href}>{t}</Link> : <span key={t}>{t}</span>)}</nav>}{h && <Wd as="h1" t={h} />}{p && <p className="j">{p}</p>}{acts && <div className="acts">{acts}</div>}</div>{right || (photos && <Fan list={photos} />)}</div>}</section></>
 }
-export const Page = ({ name, children }: { name: string; children: ReactNode }) => <div className={`T p${name}`}><div className="pgx">{children}</div><Foot /></div>
+export const Page = ({ name, children }: { name: string; children: ReactNode }) => <div className={`T p${name}`}><ViewTransition enter="pg-in" exit="pg-out" default="none"><div className="pgx">{children}</div></ViewTransition><Foot /></div>
 
 export const wa = (n: string, text: string) => `https://wa.me/${n}?text=${encodeURIComponent(text)}`
 export async function Ask({ t = 'Ask on WhatsApp', text = 'Hello Kaya Jewellery, I have a question.', cls = 'btn gold' }: { t?: string; text?: string; cls?: string }) {
@@ -55,12 +55,12 @@ export async function Foot() {
     <div><h3>Visit or call</h3><a href={'tel:' + b.phone.replace(/\s/g, '')}>{b.person}, {b.phone}</a><a href={'mailto:' + b.email}>{b.email}</a><p>{b.address}</p></div></div>
     <div className="w fb"><span>© {new Date().getFullYear()} {b.name}. All rights reserved.</span><span>Prices include all taxes. No return or refund. <Link href="/policy/returns">T&amp;C apply</Link></span></div></footer>
 }
-export function Invite({ h, p, photo: n, acts }: { h: string; p: string; photo: string; acts?: ReactNode }) {
-  return <section className="inv"><Melt n={n} /><div className="w"><div className="ct"><Wd t={h} /><p className="j">{p}</p><div className="acts">{acts || <Link className="btn gold" href="/collection"><span>Shop all designs</span></Link>}<Ask cls="lk" /></div></div></div></section>
+export function Invite({ h, p, acts }: { h: string; p?: string; acts?: ReactNode }) {
+  return <section className="inv"><div className="w"><div className="ct rv"><div><h2>{h}</h2>{p && <p>{p}</p>}</div><div className="acts">{acts || <Link className="btn gold" href="/collection"><span>Shop all designs</span></Link>}<Ask cls="lk" /></div></div></div></section>
 }
 type Row = [string, string, string]
-export const Steps = ({ list, num }: { list: Row[]; num?: boolean }) => <ol className={'string n' + list.length}>{list.map(([i, h, p], k) => <li className="rv" key={h} style={{ '--i': k }}><span className="bead">{num ? k + 1 : <Ic n={i} />}</span><h3>{h}</h3><p>{p}</p></li>)}</ol>
+export const Steps = ({ list, num, brief }: { list: Row[]; num?: boolean; brief?: boolean }) => <ol className={'string n' + list.length + (brief ? ' brief' : '')}>{list.map(([i, h, p], k) => <li className="rv" key={h} style={{ '--i': k }}><span className="bead">{num ? k + 1 : <Ic n={i} />}</span><h3>{h}</h3>{!brief && <p>{p}</p>}</li>)}</ol>
 export const STEPS = content.steps as Row[]
-export const P4 = () => <ul className="p4">{(content.prom as Row[]).map(([i, h, p], k) => <li className="rv" key={h} style={{ '--i': k }}><Ic n={i} /><div><h3>{h}</h3><p>{p}</p></div></li>)}</ul>
+export const P4 = ({ brief }: { brief?: boolean }) => <ul className={'p4' + (brief ? ' brief' : '')}>{(content.prom as Row[]).map(([i, h, p], k) => <li className="rv" key={h} style={{ '--i': k }}><Ic n={i} /><div><h3>{h}</h3>{!brief && <p>{p}</p>}</div></li>)}</ul>
 export const Care = () => <ul className="care">{(content.care as Row[]).map(([i, h, p], k) => <li className="rv" key={h} style={{ '--i': k }}><span className="bead"><Ic n={i} /></span><h3>{h}</h3><p>{p}</p></li>)}</ul>
 export const METALS = content.metals as Row[]

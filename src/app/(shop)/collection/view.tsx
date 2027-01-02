@@ -1,8 +1,8 @@
 'use client'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Ic, Melt, None } from '@/components/ui'
+import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { Fan, Ic, None } from '@/components/ui'
 import { Cards } from '@/components/shop/card'
 import { shut, tell, ui } from '@/components/shop/store'
 import { bucket, PRICES, word } from '@/lib/words'
@@ -22,6 +22,7 @@ export function Collection({ all, groups, heads, bar, nav, ask, children }: { al
   const w = q.trim().toLowerCase()
   const fits = (p: Mini, skip = '') => (!w || `${p.name} ${p.code} ${p.look} ${p.cat} ${p.typ} ${p.occ}`.toLowerCase().includes(w)) && KEYS.every((k) => k === skip || !f[k].length || val(p, k).some((x) => f[k].includes(x)))
   const hits = useMemo(() => all.filter((p) => fits(p)).sort(SORT[sort]), [all, f, w, sort]) // eslint-disable-line
+  const shown = useDeferredValue(hits), cut = useDeferredValue(lim) // ticks and counts change at once, the photos glide after
   const put = (nf: F, nq = q) => {
     setF(nf); setLim(STEP)
     const u = new URLSearchParams(); KEYS.forEach((k) => nf[k].forEach((v) => u.append(k, v))); if (nq.trim()) u.set('q', nq.trim())
@@ -32,7 +33,7 @@ export function Collection({ all, groups, heads, bar, nav, ask, children }: { al
   const clear = () => { setQ(''); put(Object.fromEntries(KEYS.map((k) => [k, []])), '') }
   const one = f.cat.length === 1 && heads[f.cat[0]] ? f.cat[0] : 'All', head = heads[one], picked = KEYS.flatMap((k) => f[k].map((v) => [k, v])), n = picked.length + (w ? 1 : 0)
   const h1 = one === 'All' ? (f.typ.length === 1 && !f.cat.length ? 'Imitation ' + f.typ[0].toLowerCase() : 'Imitation jewellery collection') : ({ Necklaces: 'Imitation necklace sets', Earrings: 'Imitation earrings and jhumka', Bangles: 'Imitation bangles and kada', Bracelets: 'Imitation bracelets' } as Record<string, string>)[one] || one
-  return <>{bar}<section className="band"><i className={'bg v' + head.velvet} aria-hidden="true" />{head.photos[0] && <Melt key={head.photos[0]} n={head.photos[0]} />}<header className="w bar">{nav}</header><div className="w bg2"><div className="bt"><nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>Collection</span></nav><div className="sw" key={h1}><h1>{h1}</h1></div><p className="j">{head.p}</p></div></div></section>
+  return <>{bar}<section className="band"><i className={'bg v' + head.velvet} aria-hidden="true" /><header className="w bar">{nav}</header><div className="w bg2"><div className="bt"><nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>Collection</span></nav><div className="sw" key={h1}><h1>{h1}</h1></div><p className="j">{head.p}</p></div><Fan key={head.photos.join()} list={head.photos} /></div></section>
     <main><section className="sec tight"><div className="w shp" ref={top}>
       <aside className={'side' + (side ? ' open' : '')} aria-label="Filters"><div className="sh"><h2>Filters</h2>{n > 0 && <button className="lk" type="button" onClick={clear}>Clear all</button>}<button className="xb" type="button" aria-label="Close filters" onClick={shut}><Ic n="x" /></button></div>
         <div className="sb"><label className="srch"><Ic n="look" /><span className="vh">Search by name or code</span><input type="search" placeholder="Name or code" value={q} onChange={(e) => { setQ(e.target.value); setLim(STEP) }} /></label>
@@ -42,7 +43,7 @@ export function Collection({ all, groups, heads, bar, nav, ask, children }: { al
       <div className="shm"><div className="tb"><button className="btn line fbt" type="button" onClick={() => ui.set({ open: 'side' })}><Ic n="filt" /><span>Filters</span>{n > 0 && <b>{n}</b>}</button><p aria-live="polite"><b>{word(hits.length, 'design', 'designs')}</b></p><label className="srt"><span>Sort by</span><select value={sort} onChange={(e) => setSort(e.target.value)}>{Object.keys(SORT).map((s) => <option key={s}>{s}</option>)}</select></label></div>
         {n > 0 && <div className="pks">{picked.map(([k, v]) => <button key={k + v} type="button" aria-label={'Remove filter ' + v} onClick={() => flip(k, v)}><span>{v}</span><Ic n="x" /></button>)}{w && <button type="button" aria-label="Clear search" onClick={() => { setQ(''); put(f, '') }}><span>“{q.trim()}”</span><Ic n="x" /></button>}</div>}
         {!hits.length && <None h="No design matches all of that" p="Remove one filter, or send us a picture and we will try to match it."><button className="btn line" type="button" onClick={clear}><span>Clear all filters</span></button></None>}
-        <Cards list={hits.slice(0, lim)} cls="g3" eager={3} />
+        <Cards list={shown.slice(0, cut)} cls="g3" eager={3} glide />
         {hits.length > 0 && <div className="lm"><p>You have seen {Math.min(lim, hits.length)} of {hits.length}</p><i aria-hidden="true"><b style={{ width: Math.min(100, (lim / hits.length) * 100) + '%' }} /></i>{hits.length > lim && <button className="btn line" type="button" onClick={() => setLim(lim + STEP)}><span>Show {Math.min(STEP, hits.length - lim)} more</span></button>}</div>}</div>
     </div></section>{children}</main></>
 }

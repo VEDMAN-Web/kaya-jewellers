@@ -22,6 +22,6 @@ export const Logo = ({ w = 160 }: { w?: number }) => <img src="/logo-deep.svg" w
 /** A heading whose words rise one after the other. */
 export const Wd = ({ t, as: T = 'h2' }: { t: string; as?: 'h1' | 'h2' }) => <T className="wds">{t.split(/\s+/).map((w, i) => <span key={i}><span className="wd" style={{ '--i': i }}><span>{w}</span></span>{' '}</span>)}</T>
 export const Hd = ({ h, p }: { h: string; p?: string }) => <div className="hd"><Wd t={h} />{p && <p className="sub rv">{p}</p>}</div>
-/** A photo whose edges melt into the page. */
-export const Melt = ({ n, alt, sizes = '(max-width: 920px) 100vw, 660px' }: { n: string; alt?: string; sizes?: string }) => <span className="mel" aria-hidden={alt ? undefined : true}><Pic n={n} alt={alt} sizes={sizes} eager /></span>
+/** Three small photos that open like a fan beside a page title. */
+export const Fan = ({ list }: { list: string[] }) => <div className="fan" aria-hidden="true">{list.slice(0, 3).map((n, i) => <span className="ph" key={n} style={{ '--i': i }}><Pic n={n} sizes="120px" eager /></span>)}</div>
 export const None = ({ h, p, children }: { h: string; p: string; children?: ReactNode }) => <div className="none"><p><b>{h}</b></p><p>{p}</p>{children}</div>

@@ -40,6 +40,22 @@ if (!done.night) {
   await sql`update settings set value = value || '{"night": true}' where key = 'changes'`
 }
 
+if (!done.neat) {
+  // Shorter words and a ring of photos on the home page. Anything the owner already rewrote is left alone.
+  const was = JSON.parse(fs.readFileSync(path.join(here, 'short.json'), 'utf8')), get = async (key) => (await sql`select value from settings where key = ${key}`)[0].value
+  const home = await get('home'), pages = await get('pages'), collections = await get('collections')
+  for (const x of home.sections) {
+    const w = was.home[x.k]
+    if (w && x.h === w[0] && x.p === w[1]) [x.h, x.p] = [w[2], w[3]]
+    if (x.k === 'order') x.on = false
+  }
+  if (home.slides.map((x) => x.photo).join() === '13a,14a,22g,12a,20a') home.slides = seed.settings.home.slides
+  for (const [k, [a, b]] of Object.entries(was.pages)) if (pages[k].p === a) pages[k].p = b
+  for (const [k, [a, b]] of Object.entries(was.collections)) if (collections[k]?.p === a) collections[k].p = b
+  for (const [key, value] of Object.entries({ home, pages, collections })) await sql`update settings set value = ${sql.json(value)} where key = ${key}`
+  await sql`update settings set value = value || '{"neat": true}' where key = 'changes'`
+}
+
 const [{ s }] = await sql`select count(*)::int s from staff`
 if (!s && process.env.OWNER_LOGIN) {
   const pass = process.env.OWNER_PASS || randomBytes(9).toString('base64url')

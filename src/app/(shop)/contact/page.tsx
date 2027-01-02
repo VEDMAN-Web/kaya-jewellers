@@ -9,7 +9,7 @@ import { mini, products, settings } from '@/lib/data'
 export async function generateMetadata(): Promise<Metadata> { const { seo } = await settings(); return { title: seo.contact.t, description: seo.contact.d, alternates: { canonical: '/contact' } } }
 export default async function P() {
   const [{ pages: { contact: c }, business: b }, all] = await Promise.all([settings(), products()])
-  return <Page name="Contact"><Top v={0} now="/contact" crumbs={[['Contact']]} h={c.h} p={c.p} photos={['16a']} />
+  return <Page name="Contact"><Top v={0} now="/contact" crumbs={[['Contact']]} h={c.h} p={c.p} photos={['16a', 'f06', '12a']} />
     <main><section className="sec"><div className="w cg"><div><Wd t="Visit, call or write" /><ul className="cl rv"><li><Ic n="tel" /><div><h3>{b.person}</h3><a href={'tel:' + b.phone.replace(/\s/g, '')}>{b.phone}</a></div></li><li><Ic n="mail" /><div><h3>Email</h3><a href={'mailto:' + b.email}>{b.email}</a></div></li><li><Ic n="pin" /><div><h3>Our unit</h3><p>{b.address}</p></div></li></ul><div className="acts rv"><Ask /><a className="btn line" href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.address)} target="_blank" rel="noopener"><span>Open in Google Maps</span></a></div><div className="nx rv"><h3>Asking about an order?</h3><p>Keep the order number ready. You can also see where your parcel is on the <Link className="lk" href="/track">Track order</Link> page.</p></div></div><Enquiry kind="contact" /></div></section>
-      <section className="sec"><div className="w"><Hd h="Most loved right now" /><Cards list={all.slice(0, 4).map(mini)} /></div></section></main></Page>
+      <section className="sec"><div className="w"><Hd h="Most loved right now" /><Cards list={all.slice(0, 5).map(mini)} cls="g5" /></div></section></main></Page>
 }

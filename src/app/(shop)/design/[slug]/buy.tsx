@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, ViewTransition } from 'react'
 import { Ic, Pic } from '@/components/ui'
 import { Heart, Price } from '@/components/shop/card'
 import { useSwipe } from '@/components/shop/bits'
@@ -27,7 +27,7 @@ export function Buy({ p, ship, ask, stars, count }: { p: Mini; ship: { free: num
   const swipe = useSwipe(() => setView((v) => (v + 1) % n), () => setView((v) => (v - 1 + n) % n))
   return <><section className="sec tight"><div className="w pd"><div className="pv swipe2" {...swipe}>
     <div className="th" role="group" aria-label="Photos">{p.photos.map((x, i) => <button key={x} className="vt" type="button" aria-label={'Photo ' + (i + 1)} aria-pressed={view === i} onClick={() => setView(i)}><Pic n={x} sizes="62px" eager /></button>)}</div>
-    <div className="big" ref={big} onPointerMove={(e) => { if (e.pointerType !== 'mouse') return; const b = big.current!.getBoundingClientRect(); big.current!.style.setProperty('--x', ((e.clientX - b.left) / b.width) * 100 + '%'); big.current!.style.setProperty('--y', ((e.clientY - b.top) / b.height) * 100 + '%') }}><div className="sw">{p.photos.map((x, i) => <Pic key={x} className={'ps' + (view === i ? ' on' : '') + (i > 1 ? ' fit' : '')} n={x} alt={i ? '' : p.name + ', ' + p.look} sizes="(max-width: 920px) 324px, 760px" eager={!i} />)}</div></div></div>
+    <div className="big" ref={big} onPointerMove={(e) => { if (e.pointerType !== 'mouse') return; const b = big.current!.getBoundingClientRect(); big.current!.style.setProperty('--x', ((e.clientX - b.left) / b.width) * 100 + '%'); big.current!.style.setProperty('--y', ((e.clientY - b.top) / b.height) * 100 + '%') }}><ViewTransition name={'p-' + p.code} share="shot" default="none"><div className="sw1" style={{ backgroundImage: `url(${photo(p.photos[0], 320)})` }}>{p.photos.map((x, i) => <Pic key={x} className={'ps' + (view === i ? ' on' : '') + (i > 1 ? ' fit' : '')} n={x} alt={i ? '' : p.name + ', ' + p.look} sizes="(max-width: 920px) 324px, 620px" eager={!i} />)}</div></ViewTransition></div></div>
     <div className="pi"><div className="ph1"><h1>{p.name}</h1><Heart p={p} /></div><p className="sku"><span>{p.code}</span><span>{p.typ}</span>{count > 0 && <a href="#reviews"><Ic n="star" />{stars.toFixed(1)} ({count})</a>}</p><p className="j">{p.d}</p>
       <div className="rate"><Price p={p} big /><span>Price includes all taxes</span>{stock > 0 && stock < 6 && <span className="low1">Only {stock} left</span>}</div>
       {stock ? <div className="buy" ref={buy}><div className="qt lg"><button type="button" aria-label="Fewer pieces" disabled={qty < 2} onClick={() => setQty(qty - 1)}><Ic n="minus" /></button><i>{qty}</i><button type="button" aria-label="More pieces" disabled={qty >= Math.min(10, stock)} onClick={() => setQty(qty + 1)}><Ic n="pl" /></button></div><button className="btn line" type="button" onClick={add}><span>{on ? 'Update cart' : 'Add to cart'}</span></button><button className="btn gold" type="button" onClick={now}><span>Buy now</span></button></div>
